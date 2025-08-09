@@ -21,12 +21,12 @@ void setup() {
     loco.send_B2_hello();
 
     uart.print(PSTR("Initializing INA219...\n"));
-    if (!ina219.begin()) {
+    //if (!ina219.begin()) {
 		//uart.print(PSTR("Failed to find INA219 chip"));
 		//while (1) { delay(1000); }
-	} else {
+	//} else {
         //uart.print(PSTR("INA219 chip found\n"));
-	}
+	//}
 	
 	//ina219.setCalibration_32V_2A();  // Настройка по умолчанию (32 В, до 2 А)
 }
