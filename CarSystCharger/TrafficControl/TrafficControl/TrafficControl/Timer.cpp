@@ -12,19 +12,19 @@ Timer::Timer()
 	sei();
 }
 
-ISR(TIMER2_OVF_vect)	// F = 16MHz / (8 * 200) = 10 000 Hz
-{
-	TIMSK2 &= ~(1 << TOIE2);			//disable interrupt
-	TCNT2 = 0xFF - 220;
-	if (timer.cnt_1Hz >= 163) {
-		timer.ena_timer_1Hz = true;
-		timer.cnt_1Hz = 0;
-	} else {
-		timer.cnt_1Hz++;
-	}
-
-	TIMSK2 |= (1 << TOIE2);				//enable interrupt
-}
-
+//ISR(TIMER2_OVF_vect)	// F = 16MHz / (8 * 200) = 10 000 Hz
+//{
+	//TIMSK2 &= ~(1 << TOIE2);			//disable interrupt
+	//TCNT2 = 0xFF - 220;
+	//if (timer.cnt_1Hz >= 163) {
+		//timer.ena_timer_1Hz = true;
+		//timer.cnt_1Hz = 0;
+	//} else {
+		//timer.cnt_1Hz++;
+	//}
+//
+	//TIMSK2 |= (1 << TOIE2);				//enable interrupt
+//}
+//
 
 #endif
