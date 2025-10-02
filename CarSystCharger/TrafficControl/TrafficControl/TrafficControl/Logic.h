@@ -1,16 +1,22 @@
 #ifndef LOGIC_H_
 #define LOGIC_H_
 
-bool type_magnet_parking(uint16_t addr_B0);		//определение типа магнита по адресу
-void change_out(uint16_t addr_B0, bool state);
-void reset_outs();
-void logic_B0(uint16_t addr_B0, bool state);
-void handler_detecor(void);		//обновление входных пинов
-void logic_timer_1Hz();
-void logic_timer_2Hz();
-void logic_timer_10Hz();
+#include "Adafruit_ina219.h"
 
+struct Charger {
+    Charger(uint8_t addr, uint8_t pinEna, uint8_t pinServo, uint8_t pinCh);
 
-void reset_data();
+    int addr; // I2C address
+
+    uint8_t pinEna;  // pin enable
+    uint8_t pinServo; // pin servo
+    uint8_t pinCh;   // pin charge
+
+    Adafruit_INA219 ina219; // Current and voltage sensor
+
+    float voltage;
+    float current;
+
+};
 
 #endif /*LOGIC_H_*/

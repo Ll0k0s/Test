@@ -1,0 +1,50 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/TrafficControl",
+                "${workspaceFolder}/LoconetLib",
+                "D:/Test/CarSystCharger/TrafficControl/ArduinoCore/include/core",
+                "D:/Test/CarSystCharger/TrafficControl/ArduinoCore/include/core/**",
+                "D:/Test/CarSystCharger/TrafficControl/ArduinoCore/include/variants/standard",
+                "C:/Program Files (x86)/Atmel/Studio/7.0/Packs/atmel/ATmega_DFP/1.7.374/include",
+                "C:/Program Files (x86)/Atmel/Studio/7.0/toolchain/avr8/avr8-gnu-toolchain/avr/include",
+                "C:/Program Files (x86)/Atmel/Studio/7.0/toolchain/avr8/avr8-gnu-toolchain/lib/gcc/avr/5.4.0/include"
+            ],
+            "defines": [
+                "ARDUINO=108013",
+                "ARDUINO_AVR_UNO",
+                "ARDUINO_ARCH_AVR",
+                "F_CPU=8000000L",
+                "__AVR_ATmega328PB__",
+                "__AVR__",
+                "__cplusplus=201103L",
+                "HAVE_HWSERIAL0"
+            ],
+            "forcedInclude": [
+                "D:/Test/CarSystCharger/TrafficControl/ArduinoCore/include/core/Arduino.h",
+                "${workspaceFolder}/.vscode/arduino_stubs.h"
+            ],
+            "compilerPath": "C:/Program Files (x86)/Atmel/Studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/avr-g++.exe",
+            "cStandard": "c11",
+            "cppStandard": "gnu++11",
+            "intelliSenseMode": "gcc-x86",
+            "compilerArgs": [
+                "-mmcu=atmega328pb",
+                "-DF_CPU=8000000L",
+                "-DARDUINO=108013"
+            ],
+            "browse": {
+                "path": [
+                    "${workspaceFolder}",
+                    "D:/Test/CarSystCharger/TrafficControl/ArduinoCore/include/core",
+                    "D:/Test/CarSystCharger/TrafficControl/ArduinoCore/include/variants/standard"
+                ],
+                "limitSymbolsToIncludedHeaders": false
+            }
+        }
+    ],
+    "version": 4
+}

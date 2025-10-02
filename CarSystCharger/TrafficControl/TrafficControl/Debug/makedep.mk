@@ -12,6 +12,8 @@ TrafficControl\Adafruit_INA219.cpp
 
 TrafficControl\Adafruit_SPIDevice.cpp
 
+TrafficControl\Charger.cpp
+
 TrafficControl\LocoPacket.cpp
 
 TrafficControl\Logic.cpp
@@ -32,7 +34,7 @@ LoconetLib\utility\utils.c
 
 Sketch.cpp
 
-TrafficControl\Wire\src\utility\twi.c
+TrafficControl\Wire\utility\twi.c
 
-TrafficControl\Wire\src\Wire.cpp
+TrafficControl\Wire\Wire.cpp
 

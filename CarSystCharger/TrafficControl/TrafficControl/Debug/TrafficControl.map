@@ -1,5 +1,9 @@
 Archive member included to satisfy reference by file (symbol)
 
+c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3.o)
+                              Sketch.o (__subsf3)
+c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3x.o)
+                              c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3.o) (__addsf3x)
 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3.o)
                               TrafficControl/Adafruit_INA219.o (__divsf3)
 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o)
@@ -7,19 +11,19 @@ c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/..
 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(floatsisf.o)
                               TrafficControl/Adafruit_INA219.o (__floatunsisf)
 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_inf.o)
-                              c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o) (__fp_inf)
+                              c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3x.o) (__fp_inf)
 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_nan.o)
-                              c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o) (__fp_nan)
+                              c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3x.o) (__fp_nan)
 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscA.o)
-                              c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o) (__fp_pscA)
+                              c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3x.o) (__fp_pscA)
 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscB.o)
-                              c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o) (__fp_pscB)
+                              c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3x.o) (__fp_pscB)
 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_round.o)
-                              c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3.o) (__fp_round)
+                              c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3.o) (__fp_round)
 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_split3.o)
-                              c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o) (__fp_split3)
+                              c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3x.o) (__fp_split3)
 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_zero.o)
-                              c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o) (__fp_szero)
+                              c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3x.o) (__fp_zero)
 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3.o)
                               TrafficControl/Adafruit_INA219.o (__mulsf3)
 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3x.o)
@@ -35,17 +39,13 @@ D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
                               D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o) (_ZN5Print5writeEPKhj)
 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
-                              TrafficControl/Wire/src/utility/twi.o (micros)
+                              LoconetLib/LocoNet.o (delay)
 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
                               TrafficControl/Adafruit_SPIDevice.o (pinMode)
 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(abi.o)
                               D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o) (__cxa_pure_virtual)
 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(hooks.o)
                               D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o) (yield)
-c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3.o)
-                              D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o) (__subsf3)
-c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3x.o)
-                              c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3.o) (__addsf3x)
 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(cmpsf2.o)
                               D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o) (__ltsf2)
 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fixunssfsi.o)
@@ -120,26 +120,16 @@ Discarded input sections
  .text          0x00000000        0x0 TrafficControl/Adafruit_BusIO_Register.o
  .data          0x00000000        0x0 TrafficControl/Adafruit_BusIO_Register.o
  .bss           0x00000000        0x0 TrafficControl/Adafruit_BusIO_Register.o
- .text._ZN23Adafruit_BusIO_RegisterC2EP18Adafruit_I2CDevicejhhh
-                0x00000000       0x26 TrafficControl/Adafruit_BusIO_Register.o
  .text._ZN23Adafruit_BusIO_RegisterC2EP18Adafruit_SPIDevicej26_Adafruit_BusIO_SPIRegTypehhh
                 0x00000000       0x2c TrafficControl/Adafruit_BusIO_Register.o
  .text._ZN23Adafruit_BusIO_RegisterC2EP18Adafruit_I2CDeviceP18Adafruit_SPIDevice26_Adafruit_BusIO_SPIRegTypejhhh
                 0x00000000       0x34 TrafficControl/Adafruit_BusIO_Register.o
  .text._ZN23Adafruit_BusIO_RegisterC2EP22Adafruit_GenericDevicejhhh
                 0x00000000       0x2a TrafficControl/Adafruit_BusIO_Register.o
- .text._ZN23Adafruit_BusIO_Register5writeEPhh
-                0x00000000       0xd0 TrafficControl/Adafruit_BusIO_Register.o
- .text._ZN23Adafruit_BusIO_Register5writeEmh
-                0x00000000       0x5e TrafficControl/Adafruit_BusIO_Register.o
  .text._ZN23Adafruit_BusIO_Register10readCachedEv
                 0x00000000        0xc TrafficControl/Adafruit_BusIO_Register.o
- .text._ZN23Adafruit_BusIO_Register4readEPhh
-                0x00000000       0xd2 TrafficControl/Adafruit_BusIO_Register.o
  .text._ZN23Adafruit_BusIO_Register4readEv
                 0x00000000       0x66 TrafficControl/Adafruit_BusIO_Register.o
- .text._ZN23Adafruit_BusIO_Register4readEPj
-                0x00000000       0x54 TrafficControl/Adafruit_BusIO_Register.o
  .text._ZN23Adafruit_BusIO_Register4readEPh
                 0x00000000       0x2c TrafficControl/Adafruit_BusIO_Register.o
  .rodata.str1.1
@@ -162,16 +152,6 @@ Discarded input sections
                 0x00000000        0x8 TrafficControl/Adafruit_BusIO_Register.o
  .text._ZN23Adafruit_BusIO_Register15setAddressWidthEj
                 0x00000000        0x6 TrafficControl/Adafruit_BusIO_Register.o
- .debug_info    0x00000000     0x302f TrafficControl/Adafruit_BusIO_Register.o
- .debug_abbrev  0x00000000      0x595 TrafficControl/Adafruit_BusIO_Register.o
- .debug_loc     0x00000000     0x1027 TrafficControl/Adafruit_BusIO_Register.o
- .debug_aranges
-                0x00000000       0xb8 TrafficControl/Adafruit_BusIO_Register.o
- .debug_ranges  0x00000000       0xc0 TrafficControl/Adafruit_BusIO_Register.o
- .debug_line    0x00000000      0x6c6 TrafficControl/Adafruit_BusIO_Register.o
- .debug_str     0x00000000     0x24dd TrafficControl/Adafruit_BusIO_Register.o
- .comment       0x00000000       0x31 TrafficControl/Adafruit_BusIO_Register.o
- .debug_frame   0x00000000      0x298 TrafficControl/Adafruit_BusIO_Register.o
  .text          0x00000000        0x0 TrafficControl/Adafruit_GenericDevice.o
  .data          0x00000000        0x0 TrafficControl/Adafruit_GenericDevice.o
  .bss           0x00000000        0x0 TrafficControl/Adafruit_GenericDevice.o
@@ -185,83 +165,27 @@ Discarded input sections
                 0x00000000       0x22 TrafficControl/Adafruit_GenericDevice.o
  .text._ZN22Adafruit_GenericDevice4readEPhj
                 0x00000000       0x20 TrafficControl/Adafruit_GenericDevice.o
- .text._ZN22Adafruit_GenericDevice12readRegisterEPhhS0_j
-                0x00000000       0x30 TrafficControl/Adafruit_GenericDevice.o
- .text._ZN22Adafruit_GenericDevice13writeRegisterEPhhPKhj
-                0x00000000       0x30 TrafficControl/Adafruit_GenericDevice.o
- .debug_info    0x00000000      0x6e8 TrafficControl/Adafruit_GenericDevice.o
- .debug_abbrev  0x00000000      0x20a TrafficControl/Adafruit_GenericDevice.o
- .debug_loc     0x00000000      0x4f3 TrafficControl/Adafruit_GenericDevice.o
- .debug_aranges
-                0x00000000       0x50 TrafficControl/Adafruit_GenericDevice.o
- .debug_ranges  0x00000000       0x40 TrafficControl/Adafruit_GenericDevice.o
- .debug_line    0x00000000      0x2bd TrafficControl/Adafruit_GenericDevice.o
- .debug_str     0x00000000      0x557 TrafficControl/Adafruit_GenericDevice.o
- .comment       0x00000000       0x31 TrafficControl/Adafruit_GenericDevice.o
- .debug_frame   0x00000000       0xb0 TrafficControl/Adafruit_GenericDevice.o
  .text          0x00000000        0x0 TrafficControl/Adafruit_I2CDevice.o
  .data          0x00000000        0x0 TrafficControl/Adafruit_I2CDevice.o
  .bss           0x00000000        0x0 TrafficControl/Adafruit_I2CDevice.o
- .text._ZN18Adafruit_I2CDeviceC2EhP7TwoWire
-                0x00000000       0x14 TrafficControl/Adafruit_I2CDevice.o
  .text._ZN18Adafruit_I2CDevice3endEv
                 0x00000000       0x16 TrafficControl/Adafruit_I2CDevice.o
- .text._ZN18Adafruit_I2CDevice8detectedEv
-                0x00000000       0x3a TrafficControl/Adafruit_I2CDevice.o
- .text._ZN18Adafruit_I2CDevice5beginEb
-                0x00000000       0x30 TrafficControl/Adafruit_I2CDevice.o
- .text._ZN18Adafruit_I2CDevice5writeEPKhjbS1_j
-                0x00000000       0xac TrafficControl/Adafruit_I2CDevice.o
- .text._ZN18Adafruit_I2CDevice5_readEPhjb
-                0x00000000       0x6a TrafficControl/Adafruit_I2CDevice.o
- .text._ZN18Adafruit_I2CDevice4readEPhjb
-                0x00000000       0x80 TrafficControl/Adafruit_I2CDevice.o
- .text._ZN18Adafruit_I2CDevice15write_then_readEPKhjPhjb
-                0x00000000       0x64 TrafficControl/Adafruit_I2CDevice.o
  .text._ZN18Adafruit_I2CDevice7addressEv
                 0x00000000        0x6 TrafficControl/Adafruit_I2CDevice.o
  .text._ZN18Adafruit_I2CDevice8setSpeedEm
                 0x00000000        0xe TrafficControl/Adafruit_I2CDevice.o
- .debug_info    0x00000000      0xa6f TrafficControl/Adafruit_I2CDevice.o
- .debug_abbrev  0x00000000      0x357 TrafficControl/Adafruit_I2CDevice.o
- .debug_loc     0x00000000      0xac7 TrafficControl/Adafruit_I2CDevice.o
- .debug_aranges
-                0x00000000       0x68 TrafficControl/Adafruit_I2CDevice.o
- .debug_ranges  0x00000000       0x88 TrafficControl/Adafruit_I2CDevice.o
- .debug_line    0x00000000      0x390 TrafficControl/Adafruit_I2CDevice.o
- .debug_str     0x00000000      0x64f TrafficControl/Adafruit_I2CDevice.o
- .comment       0x00000000       0x31 TrafficControl/Adafruit_I2CDevice.o
- .debug_frame   0x00000000      0x1a8 TrafficControl/Adafruit_I2CDevice.o
  .text          0x00000000        0x0 TrafficControl/Adafruit_INA219.o
  .data          0x00000000        0x0 TrafficControl/Adafruit_INA219.o
  .bss           0x00000000        0x0 TrafficControl/Adafruit_INA219.o
- .text._ZN15Adafruit_INA21917getBusVoltage_rawEv
-                0x00000000       0x7a TrafficControl/Adafruit_INA219.o
- .text._ZN15Adafruit_INA21919getShuntVoltage_rawEv
-                0x00000000       0x68 TrafficControl/Adafruit_INA219.o
- .text._ZN15Adafruit_INA21914getCurrent_rawEv
-                0x00000000       0x90 TrafficControl/Adafruit_INA219.o
  .text._ZN15Adafruit_INA21912getPower_rawEv
                 0x00000000       0x90 TrafficControl/Adafruit_INA219.o
- .text._ZN15Adafruit_INA21918getShuntVoltage_mVEv
-                0x00000000       0x1e TrafficControl/Adafruit_INA219.o
- .text._ZN15Adafruit_INA21915getBusVoltage_VEv
-                0x00000000       0x1e TrafficControl/Adafruit_INA219.o
- .text._ZN15Adafruit_INA21913getCurrent_mAEv
-                0x00000000       0x48 TrafficControl/Adafruit_INA219.o
  .text._ZN15Adafruit_INA21911getPower_mWEv
                 0x00000000       0x28 TrafficControl/Adafruit_INA219.o
- .text._ZN15Adafruit_INA21921setCalibration_32V_2AEv
-                0x00000000       0xc0 TrafficControl/Adafruit_INA219.o
  .text._ZN15Adafruit_INA2194initEv
                 0x00000000        0x4 TrafficControl/Adafruit_INA219.o
- .text._ZN15Adafruit_INA2195beginEP7TwoWire
-                0x00000000       0x54 TrafficControl/Adafruit_INA219.o
  .text._ZN15Adafruit_INA2199powerSaveEb
                 0x00000000       0x8a TrafficControl/Adafruit_INA219.o
  .text._ZN15Adafruit_INA21921setCalibration_32V_1AEv
-                0x00000000       0xc0 TrafficControl/Adafruit_INA219.o
- .text._ZN15Adafruit_INA21924setCalibration_16V_400mAEv
                 0x00000000       0xc0 TrafficControl/Adafruit_INA219.o
  .text._ZN15Adafruit_INA2197successEv
                 0x00000000        0x6 TrafficControl/Adafruit_INA219.o
@@ -276,41 +200,21 @@ Discarded input sections
                 0x00000000       0x10 TrafficControl/Adafruit_SPIDevice.o
  .text._ZN18Adafruit_SPIDevice5beginEv
                 0x00000000       0x6c TrafficControl/Adafruit_SPIDevice.o
- .text._ZN18Adafruit_SPIDevice8transferEPhj
-                0x00000000      0x1c6 TrafficControl/Adafruit_SPIDevice.o
- .text._ZN18Adafruit_SPIDevice8transferEh
-                0x00000000       0x24 TrafficControl/Adafruit_SPIDevice.o
- .text._ZN18Adafruit_SPIDevice16beginTransactionEv
-                0x00000000       0x4c TrafficControl/Adafruit_SPIDevice.o
- .text._ZN18Adafruit_SPIDevice14endTransactionEv
-                0x00000000       0x2c TrafficControl/Adafruit_SPIDevice.o
- .text._ZN18Adafruit_SPIDevice13setChipSelectEi
-                0x00000000        0xe TrafficControl/Adafruit_SPIDevice.o
- .text._ZN18Adafruit_SPIDevice31beginTransactionWithAssertingCSEv
-                0x00000000       0x18 TrafficControl/Adafruit_SPIDevice.o
- .text._ZN18Adafruit_SPIDevice31endTransactionWithDeassertingCSEv
-                0x00000000       0x18 TrafficControl/Adafruit_SPIDevice.o
- .text._ZN18Adafruit_SPIDevice5writeEPKhjS1_j
-                0x00000000       0x72 TrafficControl/Adafruit_SPIDevice.o
  .text._ZN18Adafruit_SPIDevice4readEPhjh
                 0x00000000       0x42 TrafficControl/Adafruit_SPIDevice.o
- .text._ZN18Adafruit_SPIDevice15write_then_readEPKhjPhjh
-                0x00000000       0x80 TrafficControl/Adafruit_SPIDevice.o
  .text._ZN18Adafruit_SPIDevice14write_and_readEPhj
                 0x00000000       0x36 TrafficControl/Adafruit_SPIDevice.o
- .debug_info    0x00000000     0x1788 TrafficControl/Adafruit_SPIDevice.o
- .debug_abbrev  0x00000000      0x43a TrafficControl/Adafruit_SPIDevice.o
- .debug_loc     0x00000000     0x147e TrafficControl/Adafruit_SPIDevice.o
- .debug_aranges
-                0x00000000       0x90 TrafficControl/Adafruit_SPIDevice.o
- .debug_ranges  0x00000000       0xb8 TrafficControl/Adafruit_SPIDevice.o
- .debug_line    0x00000000      0x6f3 TrafficControl/Adafruit_SPIDevice.o
- .debug_str     0x00000000      0xc0a TrafficControl/Adafruit_SPIDevice.o
- .comment       0x00000000       0x31 TrafficControl/Adafruit_SPIDevice.o
- .debug_frame   0x00000000      0x2ac TrafficControl/Adafruit_SPIDevice.o
+ .text          0x00000000        0x0 TrafficControl/Charger.o
+ .data          0x00000000        0x0 TrafficControl/Charger.o
+ .bss           0x00000000        0x0 TrafficControl/Charger.o
+ .debug_line    0x00000000        0x0 TrafficControl/Charger.o
+ .debug_str     0x00000000      0x164 TrafficControl/Charger.o
+ .comment       0x00000000       0x31 TrafficControl/Charger.o
  .text          0x00000000        0x0 TrafficControl/LocoPacket.o
  .data          0x00000000        0x0 TrafficControl/LocoPacket.o
  .bss           0x00000000        0x0 TrafficControl/LocoPacket.o
+ .text._ZN10LocoPacketC2Ev
+                0x00000000       0x1c TrafficControl/LocoPacket.o
  .text._ZN10LocoPacket7send_B2Ejb
                 0x00000000       0xe4 TrafficControl/LocoPacket.o
  .text._ZN10LocoPacket13send_B2_helloEv
@@ -325,20 +229,19 @@ Discarded input sections
                 0x00000000        0x2 TrafficControl/LocoPacket.o
  .text._ZN10LocoPacket7send_B0Ejb
                 0x00000000       0x60 TrafficControl/LocoPacket.o
+ .debug_info    0x00000000     0x1d08 TrafficControl/LocoPacket.o
+ .debug_abbrev  0x00000000      0x413 TrafficControl/LocoPacket.o
+ .debug_loc     0x00000000      0x5f0 TrafficControl/LocoPacket.o
+ .debug_aranges
+                0x00000000       0x58 TrafficControl/LocoPacket.o
+ .debug_ranges  0x00000000       0x78 TrafficControl/LocoPacket.o
+ .debug_line    0x00000000      0x4a0 TrafficControl/LocoPacket.o
+ .debug_str     0x00000000     0x1117 TrafficControl/LocoPacket.o
+ .comment       0x00000000       0x31 TrafficControl/LocoPacket.o
+ .debug_frame   0x00000000       0xe0 TrafficControl/LocoPacket.o
  .text          0x00000000        0x0 TrafficControl/Logic.o
  .data          0x00000000        0x0 TrafficControl/Logic.o
  .bss           0x00000000        0x0 TrafficControl/Logic.o
- .text._Z15logic_timer_1Hzv
-                0x00000000        0x2 TrafficControl/Logic.o
- .debug_info    0x00000000      0x183 TrafficControl/Logic.o
- .debug_abbrev  0x00000000       0x98 TrafficControl/Logic.o
- .debug_aranges
-                0x00000000       0x20 TrafficControl/Logic.o
- .debug_ranges  0x00000000       0x10 TrafficControl/Logic.o
- .debug_line    0x00000000      0x116 TrafficControl/Logic.o
- .debug_str     0x00000000      0x292 TrafficControl/Logic.o
- .comment       0x00000000       0x31 TrafficControl/Logic.o
- .debug_frame   0x00000000       0x24 TrafficControl/Logic.o
  .text          0x00000000        0x0 TrafficControl/SPI.o
  .data          0x00000000        0x0 TrafficControl/SPI.o
  .bss           0x00000000        0x0 TrafficControl/SPI.o
@@ -350,31 +253,31 @@ Discarded input sections
                 0x00000000       0x38 TrafficControl/SPI.o
  .text._ZN8SPIClass17notUsingInterruptEh
                 0x00000000       0x36 TrafficControl/SPI.o
- .bss._ZN8SPIClass13interruptSaveE
-                0x00000000        0x1 TrafficControl/SPI.o
- .bss._ZN8SPIClass13interruptMaskE
-                0x00000000        0x1 TrafficControl/SPI.o
- .bss._ZN8SPIClass13interruptModeE
-                0x00000000        0x1 TrafficControl/SPI.o
  .bss._ZN8SPIClass11initializedE
                 0x00000000        0x1 TrafficControl/SPI.o
  .bss.SPI       0x00000000        0x1 TrafficControl/SPI.o
- .debug_info    0x00000000      0x66c TrafficControl/SPI.o
- .debug_abbrev  0x00000000      0x283 TrafficControl/SPI.o
- .debug_loc     0x00000000      0x1e4 TrafficControl/SPI.o
- .debug_aranges
-                0x00000000       0x38 TrafficControl/SPI.o
- .debug_ranges  0x00000000       0x28 TrafficControl/SPI.o
- .debug_line    0x00000000      0x2e7 TrafficControl/SPI.o
- .debug_str     0x00000000      0x690 TrafficControl/SPI.o
- .comment       0x00000000       0x31 TrafficControl/SPI.o
- .debug_frame   0x00000000       0x5c TrafficControl/SPI.o
  .text          0x00000000        0x0 TrafficControl/Timer.o
  .data          0x00000000        0x0 TrafficControl/Timer.o
  .bss           0x00000000        0x0 TrafficControl/Timer.o
+ .text._ZN5TimerC2Ev
+                0x00000000       0x20 TrafficControl/Timer.o
+ .debug_info    0x00000000       0xff TrafficControl/Timer.o
+ .debug_abbrev  0x00000000       0xbe TrafficControl/Timer.o
+ .debug_loc     0x00000000       0x26 TrafficControl/Timer.o
+ .debug_aranges
+                0x00000000       0x20 TrafficControl/Timer.o
+ .debug_ranges  0x00000000       0x10 TrafficControl/Timer.o
+ .debug_line    0x00000000       0xd2 TrafficControl/Timer.o
+ .debug_str     0x00000000      0x214 TrafficControl/Timer.o
+ .comment       0x00000000       0x31 TrafficControl/Timer.o
+ .debug_frame   0x00000000       0x24 TrafficControl/Timer.o
  .text          0x00000000        0x0 TrafficControl/UART.o
  .data          0x00000000        0x0 TrafficControl/UART.o
  .bss           0x00000000        0x0 TrafficControl/UART.o
+ .text._ZN4UARTC2Ev
+                0x00000000        0xe TrafficControl/UART.o
+ .text._ZN4UART5printEPKcz
+                0x00000000       0x62 TrafficControl/UART.o
  .text._ZN4UART13clear_buff_rxEv
                 0x00000000       0x1c TrafficControl/UART.o
  .text._ZN4UART9read_nameEPKc
@@ -393,6 +296,16 @@ Discarded input sections
                 0x00000000        0xa TrafficControl/UART.o
  .progmem.data._ZZN4UART4readEvE3__c
                 0x00000000       0x17 TrafficControl/UART.o
+ .debug_info    0x00000000      0xa2e TrafficControl/UART.o
+ .debug_abbrev  0x00000000      0x3eb TrafficControl/UART.o
+ .debug_loc     0x00000000      0x56a TrafficControl/UART.o
+ .debug_aranges
+                0x00000000       0x50 TrafficControl/UART.o
+ .debug_ranges  0x00000000       0x90 TrafficControl/UART.o
+ .debug_line    0x00000000      0x3e9 TrafficControl/UART.o
+ .debug_str     0x00000000      0x7af TrafficControl/UART.o
+ .comment       0x00000000       0x31 TrafficControl/UART.o
+ .debug_frame   0x00000000      0x138 TrafficControl/UART.o
  .text          0x00000000        0x0 LoconetLib/LocoNet.o
  .data          0x00000000        0x0 LoconetLib/LocoNet.o
  .bss           0x00000000        0x0 LoconetLib/LocoNet.o
@@ -402,6 +315,10 @@ Discarded input sections
                 0x00000000      0x126 LoconetLib/LocoNet.o
  .text._ZN12LocoNetClass12getStatusStrE9LN_STATUS
                 0x00000000       0x1c LoconetLib/LocoNet.o
+ .text._ZN12LocoNetClass8setTxPinEh
+                0x00000000       0x50 LoconetLib/LocoNet.o
+ .text._ZN12LocoNetClass4initEh
+                0x00000000       0x22 LoconetLib/LocoNet.o
  .text._ZN12LocoNetClass4initEv
                 0x00000000        0x6 LoconetLib/LocoNet.o
  .text._ZN12LocoNetClass9availableEv
@@ -548,20 +465,47 @@ Discarded input sections
                 0x00000000        0xc LoconetLib/LocoNet.o
  .rodata.CSWTCH.95
                 0x00000000       0x16 LoconetLib/LocoNet.o
+ .bss.LocoNet   0x00000000      0x109 LoconetLib/LocoNet.o
  .data.LoconetStatusStrings
                 0x00000000        0xe LoconetLib/LocoNet.o
+ .debug_info    0x00000000     0x5539 LoconetLib/LocoNet.o
+ .debug_abbrev  0x00000000      0x600 LoconetLib/LocoNet.o
+ .debug_loc     0x00000000     0x382b LoconetLib/LocoNet.o
+ .debug_aranges
+                0x00000000      0x260 LoconetLib/LocoNet.o
+ .debug_ranges  0x00000000      0x2a0 LoconetLib/LocoNet.o
+ .debug_line    0x00000000     0x1a87 LoconetLib/LocoNet.o
+ .debug_str     0x00000000     0x24e4 LoconetLib/LocoNet.o
+ .comment       0x00000000       0x31 LoconetLib/LocoNet.o
+ .debug_frame   0x00000000      0x7a8 LoconetLib/LocoNet.o
  .text          0x00000000        0x0 LoconetLib/utility/ln_buf.o
  .data          0x00000000        0x0 LoconetLib/utility/ln_buf.o
  .bss           0x00000000        0x0 LoconetLib/utility/ln_buf.o
+ .text.initLnBuf
+                0x00000000       0x12 LoconetLib/utility/ln_buf.o
  .text.recvLnMsg
                 0x00000000      0x208 LoconetLib/utility/ln_buf.o
  .text.getLnBufStats
                 0x00000000        0x6 LoconetLib/utility/ln_buf.o
  .text.getLnMsgSize
                 0x00000000       0x1a LoconetLib/utility/ln_buf.o
+ .debug_info    0x00000000     0x11cf LoconetLib/utility/ln_buf.o
+ .debug_abbrev  0x00000000      0x1d8 LoconetLib/utility/ln_buf.o
+ .debug_loc     0x00000000      0x375 LoconetLib/utility/ln_buf.o
+ .debug_aranges
+                0x00000000       0x38 LoconetLib/utility/ln_buf.o
+ .debug_ranges  0x00000000       0x28 LoconetLib/utility/ln_buf.o
+ .debug_line    0x00000000      0x279 LoconetLib/utility/ln_buf.o
+ .debug_str     0x00000000      0x764 LoconetLib/utility/ln_buf.o
+ .comment       0x00000000       0x31 LoconetLib/utility/ln_buf.o
+ .debug_frame   0x00000000       0xb4 LoconetLib/utility/ln_buf.o
  .text          0x00000000        0x0 LoconetLib/utility/ln_sw_uart.o
  .data          0x00000000        0x0 LoconetLib/utility/ln_sw_uart.o
  .bss           0x00000000        0x0 LoconetLib/utility/ln_sw_uart.o
+ .text._Z15setTxPortAndPinPVhh
+                0x00000000        0xe LoconetLib/utility/ln_sw_uart.o
+ .text._Z19initLocoNetHardwareP5LnBuf
+                0x00000000       0x52 LoconetLib/utility/ln_sw_uart.o
  .text._Z20sendLocoNetPacketTryP5lnMsgh
                 0x00000000      0x164 LoconetLib/utility/ln_sw_uart.o
  .text          0x00000000        0x0 LoconetLib/utility/utils.o
@@ -578,191 +522,103 @@ Discarded input sections
                 0x00000000       0x28 LoconetLib/utility/utils.o
  .debug_ranges  0x00000000       0x18 LoconetLib/utility/utils.o
  .debug_line    0x00000000      0x192 LoconetLib/utility/utils.o
- .debug_str     0x00000000      0x244 LoconetLib/utility/utils.o
+ .debug_str     0x00000000      0x234 LoconetLib/utility/utils.o
  .comment       0x00000000       0x31 LoconetLib/utility/utils.o
  .debug_frame   0x00000000       0x60 LoconetLib/utility/utils.o
  .text          0x00000000        0x0 Sketch.o
  .data          0x00000000        0x0 Sketch.o
  .bss           0x00000000        0x0 Sketch.o
- .text          0x00000000        0x0 TrafficControl/Wire/src/utility/twi.o
- .data          0x00000000        0x0 TrafficControl/Wire/src/utility/twi.o
- .bss           0x00000000        0x0 TrafficControl/Wire/src/utility/twi.o
- .text.twi_init
-                0x00000000       0x3c TrafficControl/Wire/src/utility/twi.o
+ .text          0x00000000        0x0 TrafficControl/Wire/utility/twi.o
+ .data          0x00000000        0x0 TrafficControl/Wire/utility/twi.o
+ .bss           0x00000000        0x0 TrafficControl/Wire/utility/twi.o
  .text.twi_disable
-                0x00000000       0x1a TrafficControl/Wire/src/utility/twi.o
+                0x00000000       0x1a TrafficControl/Wire/utility/twi.o
  .text.twi_setAddress
-                0x00000000        0x8 TrafficControl/Wire/src/utility/twi.o
- .text.twi_setFrequency
-                0x00000000       0x28 TrafficControl/Wire/src/utility/twi.o
+                0x00000000        0x8 TrafficControl/Wire/utility/twi.o
  .text.twi_attachSlaveRxEvent
-                0x00000000        0xa TrafficControl/Wire/src/utility/twi.o
+                0x00000000        0xa TrafficControl/Wire/utility/twi.o
  .text.twi_attachSlaveTxEvent
-                0x00000000        0xa TrafficControl/Wire/src/utility/twi.o
+                0x00000000        0xa TrafficControl/Wire/utility/twi.o
  .text.twi_reply
-                0x00000000       0x10 TrafficControl/Wire/src/utility/twi.o
- .text.twi_releaseBus
-                0x00000000        0xc TrafficControl/Wire/src/utility/twi.o
- .text.twi_setTimeoutInMicros
-                0x00000000       0x1a TrafficControl/Wire/src/utility/twi.o
- .text.twi_handleTimeout
-                0x00000000       0x2c TrafficControl/Wire/src/utility/twi.o
- .text.twi_readFrom
-                0x00000000      0x1d2 TrafficControl/Wire/src/utility/twi.o
- .text.twi_writeTo
-                0x00000000      0x1e0 TrafficControl/Wire/src/utility/twi.o
- .text.twi_stop
-                0x00000000       0x70 TrafficControl/Wire/src/utility/twi.o
- .text.twi_manageTimeoutFlag
-                0x00000000        0xe TrafficControl/Wire/src/utility/twi.o
- .text.TWI_vect
-                0x00000000      0x25a TrafficControl/Wire/src/utility/twi.o
- .bss.twi_error
-                0x00000000        0x1 TrafficControl/Wire/src/utility/twi.o
- .bss.twi_rxBufferIndex
-                0x00000000        0x1 TrafficControl/Wire/src/utility/twi.o
- .bss.twi_rxBuffer
-                0x00000000       0x20 TrafficControl/Wire/src/utility/twi.o
- .bss.twi_txBufferIndex
-                0x00000000        0x1 TrafficControl/Wire/src/utility/twi.o
- .bss.twi_masterBufferLength
-                0x00000000        0x1 TrafficControl/Wire/src/utility/twi.o
- .bss.twi_masterBufferIndex
-                0x00000000        0x1 TrafficControl/Wire/src/utility/twi.o
- .bss.twi_masterBuffer
-                0x00000000       0x20 TrafficControl/Wire/src/utility/twi.o
- .bss.twi_onSlaveReceive
-                0x00000000        0x2 TrafficControl/Wire/src/utility/twi.o
- .bss.twi_onSlaveTransmit
-                0x00000000        0x2 TrafficControl/Wire/src/utility/twi.o
- .bss.twi_do_reset_on_timeout
-                0x00000000        0x1 TrafficControl/Wire/src/utility/twi.o
- .bss.twi_timed_out_flag
-                0x00000000        0x1 TrafficControl/Wire/src/utility/twi.o
- .bss.twi_timeout_us
-                0x00000000        0x4 TrafficControl/Wire/src/utility/twi.o
- .bss.twi_inRepStart
-                0x00000000        0x1 TrafficControl/Wire/src/utility/twi.o
- .bss.twi_sendStop
-                0x00000000        0x1 TrafficControl/Wire/src/utility/twi.o
- .bss.twi_slarw
-                0x00000000        0x1 TrafficControl/Wire/src/utility/twi.o
- .group         0x00000000        0x8 TrafficControl/Wire/src/Wire.o
- .group         0x00000000        0x8 TrafficControl/Wire/src/Wire.o
- .group         0x00000000        0x8 TrafficControl/Wire/src/Wire.o
- .text          0x00000000        0x0 TrafficControl/Wire/src/Wire.o
- .data          0x00000000        0x0 TrafficControl/Wire/src/Wire.o
- .bss           0x00000000        0x0 TrafficControl/Wire/src/Wire.o
+                0x00000000       0x10 TrafficControl/Wire/utility/twi.o
+ .group         0x00000000        0x8 TrafficControl/Wire/Wire.o
+ .group         0x00000000        0x8 TrafficControl/Wire/Wire.o
+ .group         0x00000000        0x8 TrafficControl/Wire/Wire.o
+ .text          0x00000000        0x0 TrafficControl/Wire/Wire.o
+ .data          0x00000000        0x0 TrafficControl/Wire/Wire.o
+ .bss           0x00000000        0x0 TrafficControl/Wire/Wire.o
  .text._ZN5Print5flushEv
-                0x00000000        0x2 TrafficControl/Wire/src/Wire.o
+                0x00000000        0x2 TrafficControl/Wire/Wire.o
  .text._ZN7TwoWire16onReceiveServiceEPhi
-                0x00000000       0x54 TrafficControl/Wire/src/Wire.o
+                0x00000000       0x54 TrafficControl/Wire/Wire.o
  .text._ZN7TwoWire16onRequestServiceEv
-                0x00000000       0x18 TrafficControl/Wire/src/Wire.o
- .text._ZN7TwoWire5beginEv
-                0x00000000       0x24 TrafficControl/Wire/src/Wire.o
+                0x00000000       0x18 TrafficControl/Wire/Wire.o
  .text._ZN7TwoWire5beginEh
-                0x00000000       0x10 TrafficControl/Wire/src/Wire.o
+                0x00000000       0x26 TrafficControl/Wire/Wire.o
  .text._ZN7TwoWire5beginEi
-                0x00000000        0x4 TrafficControl/Wire/src/Wire.o
+                0x00000000        0x4 TrafficControl/Wire/Wire.o
  .text._ZN7TwoWire3endEv
-                0x00000000        0x4 TrafficControl/Wire/src/Wire.o
+                0x00000000        0x4 TrafficControl/Wire/Wire.o
  .text._ZN7TwoWire8setClockEm
-                0x00000000        0x8 TrafficControl/Wire/src/Wire.o
- .text._ZN7TwoWire14setWireTimeoutEmb
-                0x00000000        0xa TrafficControl/Wire/src/Wire.o
- .text._ZN7TwoWire18getWireTimeoutFlagEv
-                0x00000000        0x6 TrafficControl/Wire/src/Wire.o
- .text._ZN7TwoWire20clearWireTimeoutFlagEv
-                0x00000000        0x6 TrafficControl/Wire/src/Wire.o
- .text._ZN7TwoWire17beginTransmissionEh
-                0x00000000       0x14 TrafficControl/Wire/src/Wire.o
+                0x00000000       0x28 TrafficControl/Wire/Wire.o
  .text._ZN7TwoWire17beginTransmissionEi
-                0x00000000        0x4 TrafficControl/Wire/src/Wire.o
- .text._ZN7TwoWire15endTransmissionEh
-                0x00000000       0x26 TrafficControl/Wire/src/Wire.o
- .text._ZN7TwoWire11requestFromEhhmhh
-                0x00000000       0xa8 TrafficControl/Wire/src/Wire.o
- .text._ZN7TwoWire11requestFromEhhh
-                0x00000000       0x20 TrafficControl/Wire/src/Wire.o
+                0x00000000        0x4 TrafficControl/Wire/Wire.o
  .text._ZN7TwoWire11requestFromEhh
-                0x00000000        0x6 TrafficControl/Wire/src/Wire.o
+                0x00000000        0x6 TrafficControl/Wire/Wire.o
  .text._ZN7TwoWire11requestFromEii
-                0x00000000        0x6 TrafficControl/Wire/src/Wire.o
+                0x00000000        0x6 TrafficControl/Wire/Wire.o
  .text._ZN7TwoWire11requestFromEiii
-                0x00000000        0x4 TrafficControl/Wire/src/Wire.o
- .text._ZN7TwoWire15endTransmissionEv
-                0x00000000        0x6 TrafficControl/Wire/src/Wire.o
+                0x00000000        0x4 TrafficControl/Wire/Wire.o
  .text._ZN7TwoWire9onReceiveEPFviE
-                0x00000000        0xa TrafficControl/Wire/src/Wire.o
+                0x00000000        0xa TrafficControl/Wire/Wire.o
  .text._ZN7TwoWire9onRequestEPFvvE
-                0x00000000        0xa TrafficControl/Wire/src/Wire.o
+                0x00000000        0xa TrafficControl/Wire/Wire.o
  .bss._ZN7TwoWire14user_onReceiveE
-                0x00000000        0x2 TrafficControl/Wire/src/Wire.o
+                0x00000000        0x2 TrafficControl/Wire/Wire.o
  .bss._ZN7TwoWire14user_onRequestE
-                0x00000000        0x2 TrafficControl/Wire/src/Wire.o
- .bss._ZN7TwoWire9txAddressE
-                0x00000000        0x1 TrafficControl/Wire/src/Wire.o
+                0x00000000        0x2 TrafficControl/Wire/Wire.o
+ .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3.o)
+ .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3.o)
+ .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3x.o)
+ .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3x.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3x.o)
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3.o)
- .text.avr-libc.fplib
-                0x00000000        0x8 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3.o)
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o)
- .text.avr-libc.fplib
-                0x00000000       0xdc c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o)
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(floatsisf.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(floatsisf.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(floatsisf.o)
- .text.avr-libc.fplib
-                0x00000000       0x7a c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(floatsisf.o)
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_inf.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_inf.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_inf.o)
- .text.avr-libc.fplib
-                0x00000000        0xc c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_inf.o)
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_nan.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_nan.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_nan.o)
- .text.avr-libc.fplib
-                0x00000000        0x6 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_nan.o)
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscA.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscA.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscA.o)
- .text.avr-libc.fplib
-                0x00000000        0xe c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscA.o)
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscB.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscB.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscB.o)
- .text.avr-libc.fplib
-                0x00000000        0xe c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscB.o)
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_round.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_round.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_round.o)
- .text.avr-libc.fplib
-                0x00000000       0x22 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_round.o)
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_split3.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_split3.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_split3.o)
- .text.avr-libc.fplib
-                0x00000000       0x44 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_split3.o)
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_zero.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_zero.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_zero.o)
- .text.avr-libc.fplib
-                0x00000000        0xe c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_zero.o)
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3.o)
- .text.avr-libc.fplib
-                0x00000000        0x8 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3.o)
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3x.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3x.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3x.o)
- .text.avr-libc.fplib
-                0x00000000       0xd2 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3x.o)
  .group         0x00000000        0x8 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
  .text          0x00000000        0x0 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
  .data          0x00000000        0x0 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
@@ -787,7 +643,6 @@ Discarded input sections
  .text          0x00000000        0x0 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
  .data          0x00000000        0x0 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
  .bss           0x00000000        0x0 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
- .text._Znwj    0x00000000        0x4 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
  .text._Znaj    0x00000000        0x4 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
  .text._ZnwjPv  0x00000000        0x4 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
  .text._ZdaPv   0x00000000        0x4 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
@@ -806,34 +661,20 @@ Discarded input sections
                 0x00000000       0x48 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
  .text._ZN5Print5printERK6String
                 0x00000000       0x1c D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
- .text._ZN5Print5printEc
-                0x00000000        0xe D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
  .text._ZN5Print5printERK9Printable
                 0x00000000       0x14 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
- .rodata.str1.1
-                0x00000000        0xf D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
- .text._ZN5Print7printlnEv
-                0x00000000        0x8 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
  .text._ZN5Print7printlnEPK19__FlashStringHelper
                 0x00000000       0x24 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
  .text._ZN5Print7printlnERK6String
-                0x00000000       0x24 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
- .text._ZN5Print7printlnEPKc
                 0x00000000       0x24 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
  .text._ZN5Print7printlnEc
                 0x00000000       0x24 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
  .text._ZN5Print7printlnERK9Printable
                 0x00000000       0x24 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
- .text._ZN5Print11printNumberEmh
-                0x00000000       0x92 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
- .text._ZN5Print5printEmi
-                0x00000000       0x1a D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
  .text._ZN5Print5printEhi
                 0x00000000        0xe D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
  .text._ZN5Print7printlnEhi
                 0x00000000       0x24 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
- .text._ZN5Print5printEji
-                0x00000000        0xc D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
  .text._ZN5Print7printlnEji
                 0x00000000       0x24 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
  .text._ZN5Print7printlnEmi
@@ -846,10 +687,6 @@ Discarded input sections
                 0x00000000       0x24 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
  .text._ZN5Print7printlnEli
                 0x00000000       0x24 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
- .text._ZN5Print10printFloatEdh
-                0x00000000      0x1b6 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
- .text._ZN5Print5printEdi
-                0x00000000        0x4 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
  .text._ZN5Print7printlnEdi
                 0x00000000       0x24 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
  .rodata._ZTV5Print
@@ -858,23 +695,11 @@ Discarded input sections
  .data          0x00000000        0x0 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
  .bss           0x00000000        0x0 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
  .text.millis   0x00000000       0x18 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
- .text.micros   0x00000000       0x4a D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
- .text.delay    0x00000000       0x78 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
- .text.delayMicroseconds
-                0x00000000       0x12 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
  .text          0x00000000        0x0 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
  .data          0x00000000        0x0 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
  .bss           0x00000000        0x0 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
- .text.turnOffPWM
-                0x00000000       0x72 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
- .progmem.gcc_sw_table.turnOffPWM
-                0x00000000       0x1a D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
- .text.digitalWrite
-                0x00000000       0x5e D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
  .text.digitalRead
                 0x00000000       0x52 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
- .progmem.data.digital_pin_to_timer_PGM
-                0x00000000       0x14 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
  .progmem.data.port_to_input_PGM
                 0x00000000        0xa D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
  .text          0x00000000        0x0 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(abi.o)
@@ -896,51 +721,21 @@ Discarded input sections
  .text          0x00000000        0x0 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(hooks.o)
  .data          0x00000000        0x0 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(hooks.o)
  .bss           0x00000000        0x0 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(hooks.o)
- .text.__empty  0x00000000        0x2 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(hooks.o)
- .debug_info    0x00000000       0x3e D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(hooks.o)
- .debug_abbrev  0x00000000       0x2a D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(hooks.o)
- .debug_aranges
-                0x00000000       0x20 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(hooks.o)
- .debug_ranges  0x00000000       0x10 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(hooks.o)
- .debug_line    0x00000000       0x41 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(hooks.o)
- .debug_str     0x00000000      0x13a D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(hooks.o)
- .comment       0x00000000       0x31 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(hooks.o)
- .debug_frame   0x00000000       0x24 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(hooks.o)
- .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3.o)
- .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3.o)
- .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3.o)
- .text.avr-libc.fplib
-                0x00000000        0xe c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3.o)
- .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3x.o)
- .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3x.o)
- .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3x.o)
- .text.avr-libc.fplib
-                0x00000000       0xcc c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3x.o)
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(cmpsf2.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(cmpsf2.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(cmpsf2.o)
- .text.avr-libc.fplib
-                0x00000000        0xa c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(cmpsf2.o)
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fixunssfsi.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fixunssfsi.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fixunssfsi.o)
- .text.avr-libc.fplib
-                0x00000000       0x5e c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fixunssfsi.o)
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_cmp.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_cmp.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_cmp.o)
- .text.avr-libc.fplib
-                0x00000000       0x48 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_cmp.o)
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(gesf2.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(gesf2.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(gesf2.o)
- .text.avr-libc.fplib
-                0x00000000        0xa c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(gesf2.o)
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(unordsf2.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(unordsf2.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(unordsf2.o)
- .text.avr-libc.fplib
-                0x00000000        0xa c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(unordsf2.o)
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodqi4.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodqi4.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodqi4.o)
@@ -1096,12 +891,20 @@ Discarded input sections
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(vsnprintf_p.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(vsnprintf_p.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(vsnprintf_p.o)
+ .text.avr-libc
+                0x00000000       0x58 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(vsnprintf_p.o)
+ .comment       0x00000000       0x31 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(vsnprintf_p.o)
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(vfprintf_std.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(vfprintf_std.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(vfprintf_std.o)
+ .text.avr-libc
+                0x00000000      0x3c2 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(vfprintf_std.o)
+ .comment       0x00000000       0x2d c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(vfprintf_std.o)
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(strnlen_P.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(strnlen_P.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(strnlen_P.o)
+ .text.avr-libc
+                0x00000000       0x16 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(strnlen_P.o)
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(memcpy.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(memcpy.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(memcpy.o)
@@ -1110,12 +913,19 @@ Discarded input sections
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(strnlen.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(strnlen.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(strnlen.o)
+ .text.avr-libc
+                0x00000000       0x16 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(strnlen.o)
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(fputc.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(fputc.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(fputc.o)
+ .text.avr-libc
+                0x00000000       0x78 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(fputc.o)
+ .comment       0x00000000       0x31 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(fputc.o)
  .text          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(ultoa_invert.o)
  .data          0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(ultoa_invert.o)
  .bss           0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(ultoa_invert.o)
+ .text.avr-libc
+                0x00000000       0xbc c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(ultoa_invert.o)
  .text          0x00000000        0x0 C:/Program Files (x86)/Atmel/Studio/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega328pb/avr5\libatmega328pb.a(eerd_byte.o)
  .data          0x00000000        0x0 C:/Program Files (x86)/Atmel/Studio/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega328pb/avr5\libatmega328pb.a(eerd_byte.o)
  .bss           0x00000000        0x0 C:/Program Files (x86)/Atmel/Studio/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega328pb/avr5\libatmega328pb.a(eerd_byte.o)
@@ -1144,6 +954,8 @@ Discarded input sections
  .text.libgcc.div
                 0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_prologue.o)
  .text.libgcc   0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_prologue.o)
+ .text.libgcc.prologue
+                0x00000000       0x38 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_prologue.o)
  .text.libgcc.builtins
                 0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_prologue.o)
  .text.libgcc.fmul
@@ -1158,6 +970,8 @@ Discarded input sections
  .text.libgcc.div
                 0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_epilogue.o)
  .text.libgcc   0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_epilogue.o)
+ .text.libgcc.prologue
+                0x00000000       0x36 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_epilogue.o)
  .text.libgcc.builtins
                 0x00000000        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_epilogue.o)
  .text.libgcc.fmul
@@ -1186,6 +1000,7 @@ LOAD TrafficControl/Adafruit_GenericDevice.o
 LOAD TrafficControl/Adafruit_I2CDevice.o
 LOAD TrafficControl/Adafruit_INA219.o
 LOAD TrafficControl/Adafruit_SPIDevice.o
+LOAD TrafficControl/Charger.o
 LOAD TrafficControl/LocoPacket.o
 LOAD TrafficControl/Logic.o
 LOAD TrafficControl/SPI.o
@@ -1196,8 +1011,8 @@ LOAD LoconetLib/utility/ln_buf.o
 LOAD LoconetLib/utility/ln_sw_uart.o
 LOAD LoconetLib/utility/utils.o
 LOAD Sketch.o
-LOAD TrafficControl/Wire/src/utility/twi.o
-LOAD TrafficControl/Wire/src/Wire.o
+LOAD TrafficControl/Wire/utility/twi.o
+LOAD TrafficControl/Wire/Wire.o
 START GROUP
 LOAD c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a
 LOAD D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a
@@ -1310,320 +1125,511 @@ END GROUP
 .rela.plt
  *(.rela.plt)
 
-.text           0x00000000     0x16ea
+.text           0x00000000     0x2b96
  *(.vectors)
  .vectors       0x00000000       0xb4 C:/Program Files (x86)/Atmel/Studio/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega328pb/avr5/crtatmega328pb.o
                 0x00000000                __vector_default
                 0x00000000                __vectors
  *(.vectors)
  *(.progmem.gcc*)
-                0x000000b4                . = ALIGN (0x2)
-                0x000000b4                __trampolines_start = .
+ .progmem.gcc_sw_table.turnOffPWM
+                0x000000b4       0x1a D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+                0x000000ce                . = ALIGN (0x2)
+                0x000000ce                __trampolines_start = .
  *(.trampolines)
- .trampolines   0x000000b4        0x0 linker stubs
+ .trampolines   0x000000ce        0x0 linker stubs
  *(.trampolines*)
-                0x000000b4                __trampolines_end = .
+                0x000000ce                __trampolines_end = .
  *libprintf_flt.a:*(.progmem.data)
  *libc.a:*(.progmem.data)
  *(.progmem*)
- .progmem.data._ZZ5setupE3__c_0
-                0x000000b4       0x18 Sketch.o
- .progmem.data._ZZ5setupE3__c
-                0x000000cc        0xf Sketch.o
+ .progmem.data.digital_pin_to_timer_PGM
+                0x000000ce       0x14 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+                0x000000ce                digital_pin_to_timer_PGM
  .progmem.data.digital_pin_to_bit_mask_PGM
-                0x000000db       0x14 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
-                0x000000db                digital_pin_to_bit_mask_PGM
+                0x000000e2       0x14 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+                0x000000e2                digital_pin_to_bit_mask_PGM
  .progmem.data.digital_pin_to_port_PGM
-                0x000000ef       0x14 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
-                0x000000ef                digital_pin_to_port_PGM
+                0x000000f6       0x14 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+                0x000000f6                digital_pin_to_port_PGM
  .progmem.data.port_to_output_PGM
-                0x00000103        0xa D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
-                0x00000103                port_to_output_PGM
+                0x0000010a        0xa D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+                0x0000010a                port_to_output_PGM
  .progmem.data.port_to_mode_PGM
-                0x0000010d        0xa D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
-                0x0000010d                port_to_mode_PGM
-                0x00000118                . = ALIGN (0x2)
- *fill*         0x00000117        0x1 
+                0x00000114        0xa D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+                0x00000114                port_to_mode_PGM
+                0x0000011e                . = ALIGN (0x2)
  *(.jumptables)
  *(.jumptables*)
  *(.lowtext)
  *(.lowtext*)
-                0x00000118                __ctors_start = .
+                0x0000011e                __ctors_start = .
  *(.ctors)
- .ctors         0x00000118        0x2 Sketch.o
- .ctors         0x0000011a        0x2 TrafficControl/Wire/src/Wire.o
- .ctors         0x0000011c        0x2 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
-                0x0000011e                __ctors_end = .
-                0x0000011e                __dtors_start = .
+ .ctors         0x0000011e        0x2 Sketch.o
+ .ctors         0x00000120        0x2 TrafficControl/Wire/Wire.o
+ .ctors         0x00000122        0x2 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
+                0x00000124                __ctors_end = .
+                0x00000124                __dtors_start = .
  *(.dtors)
- .dtors         0x0000011e        0x2 Sketch.o
-                0x00000120                __dtors_end = .
+ .dtors         0x00000124        0x2 Sketch.o
+                0x00000126                __dtors_end = .
  SORT(*)(.ctors)
  SORT(*)(.dtors)
  *(.init0)
- .init0         0x00000120        0x0 C:/Program Files (x86)/Atmel/Studio/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega328pb/avr5/crtatmega328pb.o
-                0x00000120                __init
+ .init0         0x00000126        0x0 C:/Program Files (x86)/Atmel/Studio/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega328pb/avr5/crtatmega328pb.o
+                0x00000126                __init
  *(.init0)
  *(.init1)
  *(.init1)
  *(.init2)
- .init2         0x00000120        0xc C:/Program Files (x86)/Atmel/Studio/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega328pb/avr5/crtatmega328pb.o
+ .init2         0x00000126        0xc C:/Program Files (x86)/Atmel/Studio/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega328pb/avr5/crtatmega328pb.o
  *(.init2)
  *(.init3)
  *(.init3)
  *(.init4)
- .init4         0x0000012c       0x16 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
-                0x0000012c                __do_copy_data
- .init4         0x00000142       0x10 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_clear_bss.o)
-                0x00000142                __do_clear_bss
+ .init4         0x00000132       0x16 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+                0x00000132                __do_copy_data
+ .init4         0x00000148       0x10 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_clear_bss.o)
+                0x00000148                __do_clear_bss
  *(.init4)
  *(.init5)
  *(.init5)
  *(.init6)
- .init6         0x00000152       0x16 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_ctors.o)
-                0x00000152                __do_global_ctors
+ .init6         0x00000158       0x16 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_ctors.o)
+                0x00000158                __do_global_ctors
  *(.init6)
  *(.init7)
  *(.init7)
  *(.init8)
  *(.init8)
  *(.init9)
- .init9         0x00000168        0x8 C:/Program Files (x86)/Atmel/Studio/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega328pb/avr5/crtatmega328pb.o
+ .init9         0x0000016e        0x8 C:/Program Files (x86)/Atmel/Studio/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega328pb/avr5/crtatmega328pb.o
  *(.init9)
  *(.text)
- .text          0x00000170        0x4 C:/Program Files (x86)/Atmel/Studio/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega328pb/avr5/crtatmega328pb.o
-                0x00000170                __vector_38
-                0x00000170                __vector_22
-                0x00000170                __vector_28
-                0x00000170                __vector_1
-                0x00000170                __vector_32
-                0x00000170                __vector_34
-                0x00000170                __vector_24
-                0x00000170                __vector_12
-                0x00000170                __bad_interrupt
-                0x00000170                __vector_6
-                0x00000170                __vector_31
-                0x00000170                __vector_35
-                0x00000170                __vector_39
-                0x00000170                __vector_3
-                0x00000170                __vector_23
-                0x00000170                __vector_30
-                0x00000170                __vector_25
-                0x00000170                __vector_13
-                0x00000170                __vector_17
-                0x00000170                __vector_7
-                0x00000170                __vector_41
-                0x00000170                __vector_43
-                0x00000170                __vector_27
-                0x00000170                __vector_5
-                0x00000170                __vector_33
-                0x00000170                __vector_37
-                0x00000170                __vector_4
-                0x00000170                __vector_44
-                0x00000170                __vector_9
-                0x00000170                __vector_2
-                0x00000170                __vector_21
-                0x00000170                __vector_15
-                0x00000170                __vector_36
-                0x00000170                __vector_29
-                0x00000170                __vector_40
-                0x00000170                __vector_8
-                0x00000170                __vector_26
-                0x00000170                __vector_14
-                0x00000170                __vector_20
-                0x00000170                __vector_42
-                0x00000174                . = ALIGN (0x2)
+ .text          0x00000176        0x2 C:/Program Files (x86)/Atmel/Studio/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega328pb/avr5/crtatmega328pb.o
+                0x00000176                __vector_38
+                0x00000176                __vector_22
+                0x00000176                __vector_28
+                0x00000176                __vector_1
+                0x00000176                __vector_32
+                0x00000176                __vector_34
+                0x00000176                __vector_12
+                0x00000176                __bad_interrupt
+                0x00000176                __vector_6
+                0x00000176                __vector_31
+                0x00000176                __vector_35
+                0x00000176                __vector_39
+                0x00000176                __vector_3
+                0x00000176                __vector_23
+                0x00000176                __vector_30
+                0x00000176                __vector_25
+                0x00000176                __vector_13
+                0x00000176                __vector_17
+                0x00000176                __vector_7
+                0x00000176                __vector_41
+                0x00000176                __vector_43
+                0x00000176                __vector_27
+                0x00000176                __vector_5
+                0x00000176                __vector_33
+                0x00000176                __vector_37
+                0x00000176                __vector_4
+                0x00000176                __vector_44
+                0x00000176                __vector_9
+                0x00000176                __vector_2
+                0x00000176                __vector_21
+                0x00000176                __vector_15
+                0x00000176                __vector_36
+                0x00000176                __vector_29
+                0x00000176                __vector_40
+                0x00000176                __vector_8
+                0x00000176                __vector_26
+                0x00000176                __vector_14
+                0x00000176                __vector_20
+                0x00000176                __vector_42
+                0x00000178                . = ALIGN (0x2)
  *(.text.*)
+ .text._ZN23Adafruit_BusIO_RegisterC2EP18Adafruit_I2CDevicejhhh
+                0x00000178       0x26 TrafficControl/Adafruit_BusIO_Register.o
+                0x00000178                _ZN23Adafruit_BusIO_RegisterC1EP18Adafruit_I2CDevicejhhh
+                0x00000178                _ZN23Adafruit_BusIO_RegisterC2EP18Adafruit_I2CDevicejhhh
+ .text._ZN23Adafruit_BusIO_Register5writeEPhh
+                0x0000019e       0xca TrafficControl/Adafruit_BusIO_Register.o
+                0x0000019e                _ZN23Adafruit_BusIO_Register5writeEPhh
+ .text._ZN23Adafruit_BusIO_Register5writeEmh
+                0x00000268       0x5c TrafficControl/Adafruit_BusIO_Register.o
+                0x00000268                _ZN23Adafruit_BusIO_Register5writeEmh
+ .text._ZN23Adafruit_BusIO_Register4readEPhh
+                0x000002c4       0xcc TrafficControl/Adafruit_BusIO_Register.o
+                0x000002c4                _ZN23Adafruit_BusIO_Register4readEPhh
+ .text._ZN23Adafruit_BusIO_Register4readEPj
+                0x00000390       0x52 TrafficControl/Adafruit_BusIO_Register.o
+                0x00000390                _ZN23Adafruit_BusIO_Register4readEPj
+ .text._ZN22Adafruit_GenericDevice12readRegisterEPhhS0_j
+                0x000003e2       0x30 TrafficControl/Adafruit_GenericDevice.o
+                0x000003e2                _ZN22Adafruit_GenericDevice12readRegisterEPhhS0_j
+ .text._ZN22Adafruit_GenericDevice13writeRegisterEPhhPKhj
+                0x00000412       0x30 TrafficControl/Adafruit_GenericDevice.o
+                0x00000412                _ZN22Adafruit_GenericDevice13writeRegisterEPhhPKhj
+ .text._ZN18Adafruit_I2CDeviceC2EhP7TwoWire
+                0x00000442       0x14 TrafficControl/Adafruit_I2CDevice.o
+                0x00000442                _ZN18Adafruit_I2CDeviceC2EhP7TwoWire
+                0x00000442                _ZN18Adafruit_I2CDeviceC1EhP7TwoWire
+ .text._ZN18Adafruit_I2CDevice8detectedEv
+                0x00000456       0x38 TrafficControl/Adafruit_I2CDevice.o
+                0x00000456                _ZN18Adafruit_I2CDevice8detectedEv
+ .text._ZN18Adafruit_I2CDevice5beginEb
+                0x0000048e       0x2e TrafficControl/Adafruit_I2CDevice.o
+                0x0000048e                _ZN18Adafruit_I2CDevice5beginEb
+ .text._ZN18Adafruit_I2CDevice5writeEPKhjbS1_j
+                0x000004bc       0xac TrafficControl/Adafruit_I2CDevice.o
+                0x000004bc                _ZN18Adafruit_I2CDevice5writeEPKhjbS1_j
+ .text._ZN18Adafruit_I2CDevice5_readEPhjb
+                0x00000568       0x6a TrafficControl/Adafruit_I2CDevice.o
+                0x00000568                _ZN18Adafruit_I2CDevice5_readEPhjb
+ .text._ZN18Adafruit_I2CDevice4readEPhjb
+                0x000005d2       0x7e TrafficControl/Adafruit_I2CDevice.o
+                0x000005d2                _ZN18Adafruit_I2CDevice4readEPhjb
+ .text._ZN18Adafruit_I2CDevice15write_then_readEPKhjPhjb
+                0x00000650       0x60 TrafficControl/Adafruit_I2CDevice.o
+                0x00000650                _ZN18Adafruit_I2CDevice15write_then_readEPKhjPhjb
  .text._ZN15Adafruit_INA219C2Eh
-                0x00000174       0x1a TrafficControl/Adafruit_INA219.o
-                0x00000174                _ZN15Adafruit_INA219C1Eh
-                0x00000174                _ZN15Adafruit_INA219C2Eh
+                0x000006b0       0x1a TrafficControl/Adafruit_INA219.o
+                0x000006b0                _ZN15Adafruit_INA219C1Eh
+                0x000006b0                _ZN15Adafruit_INA219C2Eh
  .text._ZN15Adafruit_INA219D2Ev
-                0x0000018e        0xa TrafficControl/Adafruit_INA219.o
-                0x0000018e                _ZN15Adafruit_INA219D1Ev
-                0x0000018e                _ZN15Adafruit_INA219D2Ev
- .text._ZN10LocoPacketC2Ev
-                0x00000198       0x1c TrafficControl/LocoPacket.o
-                0x00000198                _ZN10LocoPacketC2Ev
-                0x00000198                _ZN10LocoPacketC1Ev
- .text._ZN5TimerC2Ev
-                0x000001b4       0x20 TrafficControl/Timer.o
-                0x000001b4                _ZN5TimerC2Ev
-                0x000001b4                _ZN5TimerC1Ev
- .text._ZN4UARTC2Ev
-                0x000001d4        0xe TrafficControl/UART.o
-                0x000001d4                _ZN4UARTC1Ev
-                0x000001d4                _ZN4UARTC2Ev
- .text._ZN4UART5printEPKcz
-                0x000001e2       0x62 TrafficControl/UART.o
-                0x000001e2                _ZN4UART5printEPKcz
- .text._ZN12LocoNetClass8setTxPinEh
-                0x00000244       0x50 LoconetLib/LocoNet.o
-                0x00000244                _ZN12LocoNetClass8setTxPinEh
- .text._ZN12LocoNetClass4initEh
-                0x00000294       0x22 LoconetLib/LocoNet.o
-                0x00000294                _ZN12LocoNetClass4initEh
- .text.initLnBuf
-                0x000002b6       0x12 LoconetLib/utility/ln_buf.o
-                0x000002b6                initLnBuf
- .text._Z15setTxPortAndPinPVhh
-                0x000002c8        0xe LoconetLib/utility/ln_sw_uart.o
-                0x000002c8                _Z15setTxPortAndPinPVhh
+                0x000006ca        0xa TrafficControl/Adafruit_INA219.o
+                0x000006ca                _ZN15Adafruit_INA219D1Ev
+                0x000006ca                _ZN15Adafruit_INA219D2Ev
+ .text._ZN15Adafruit_INA21917getBusVoltage_rawEv
+                0x000006d4       0x76 TrafficControl/Adafruit_INA219.o
+                0x000006d4                _ZN15Adafruit_INA21917getBusVoltage_rawEv
+ .text._ZN15Adafruit_INA21919getShuntVoltage_rawEv
+                0x0000074a       0x64 TrafficControl/Adafruit_INA219.o
+                0x0000074a                _ZN15Adafruit_INA21919getShuntVoltage_rawEv
+ .text._ZN15Adafruit_INA21914getCurrent_rawEv
+                0x000007ae       0x88 TrafficControl/Adafruit_INA219.o
+                0x000007ae                _ZN15Adafruit_INA21914getCurrent_rawEv
+ .text._ZN15Adafruit_INA21918getShuntVoltage_mVEv
+                0x00000836       0x1a TrafficControl/Adafruit_INA219.o
+                0x00000836                _ZN15Adafruit_INA21918getShuntVoltage_mVEv
+ .text._ZN15Adafruit_INA21915getBusVoltage_VEv
+                0x00000850       0x1a TrafficControl/Adafruit_INA219.o
+                0x00000850                _ZN15Adafruit_INA21915getBusVoltage_VEv
+ .text._ZN15Adafruit_INA21913getCurrent_mAEv
+                0x0000086a       0x46 TrafficControl/Adafruit_INA219.o
+                0x0000086a                _ZN15Adafruit_INA21913getCurrent_mAEv
+ .text._ZN15Adafruit_INA21921setCalibration_32V_2AEv
+                0x000008b0       0xb8 TrafficControl/Adafruit_INA219.o
+                0x000008b0                _ZN15Adafruit_INA21921setCalibration_32V_2AEv
+ .text._ZN15Adafruit_INA2195beginEP7TwoWire
+                0x00000968       0x4e TrafficControl/Adafruit_INA219.o
+                0x00000968                _ZN15Adafruit_INA2195beginEP7TwoWire
+ .text._ZN15Adafruit_INA21924setCalibration_16V_400mAEv
+                0x000009b6       0xb8 TrafficControl/Adafruit_INA219.o
+                0x000009b6                _ZN15Adafruit_INA21924setCalibration_16V_400mAEv
+ .text._ZN18Adafruit_SPIDevice8transferEPhj
+                0x00000a6e      0x1c6 TrafficControl/Adafruit_SPIDevice.o
+                0x00000a6e                _ZN18Adafruit_SPIDevice8transferEPhj
+ .text._ZN18Adafruit_SPIDevice8transferEh
+                0x00000c34       0x22 TrafficControl/Adafruit_SPIDevice.o
+                0x00000c34                _ZN18Adafruit_SPIDevice8transferEh
+ .text._ZN18Adafruit_SPIDevice16beginTransactionEv
+                0x00000c56       0x4c TrafficControl/Adafruit_SPIDevice.o
+                0x00000c56                _ZN18Adafruit_SPIDevice16beginTransactionEv
+ .text._ZN18Adafruit_SPIDevice14endTransactionEv
+                0x00000ca2       0x2c TrafficControl/Adafruit_SPIDevice.o
+                0x00000ca2                _ZN18Adafruit_SPIDevice14endTransactionEv
+ .text._ZN18Adafruit_SPIDevice13setChipSelectEi
+                0x00000cce        0xe TrafficControl/Adafruit_SPIDevice.o
+                0x00000cce                _ZN18Adafruit_SPIDevice13setChipSelectEi
+ .text._ZN18Adafruit_SPIDevice31beginTransactionWithAssertingCSEv
+                0x00000cdc       0x14 TrafficControl/Adafruit_SPIDevice.o
+                0x00000cdc                _ZN18Adafruit_SPIDevice31beginTransactionWithAssertingCSEv
+ .text._ZN18Adafruit_SPIDevice31endTransactionWithDeassertingCSEv
+                0x00000cf0       0x14 TrafficControl/Adafruit_SPIDevice.o
+                0x00000cf0                _ZN18Adafruit_SPIDevice31endTransactionWithDeassertingCSEv
+ .text._ZN18Adafruit_SPIDevice5writeEPKhjS1_j
+                0x00000d04       0x6a TrafficControl/Adafruit_SPIDevice.o
+                0x00000d04                _ZN18Adafruit_SPIDevice5writeEPKhjS1_j
+ .text._ZN18Adafruit_SPIDevice15write_then_readEPKhjPhjh
+                0x00000d6e       0x78 TrafficControl/Adafruit_SPIDevice.o
+                0x00000d6e                _ZN18Adafruit_SPIDevice15write_then_readEPKhjPhjh
+ .text._ZN7ChargerC2Ehhhh
+                0x00000de6       0x72 TrafficControl/Logic.o
+                0x00000de6                _ZN7ChargerC1Ehhhh
+                0x00000de6                _ZN7ChargerC2Ehhhh
  .text.__vector_10
-                0x000002d6       0x64 LoconetLib/utility/ln_sw_uart.o
-                0x000002d6                __vector_10
+                0x00000e58       0x64 LoconetLib/utility/ln_sw_uart.o
+                0x00000e58                __vector_10
  .text.__vector_11
-                0x0000033a      0x29e LoconetLib/utility/ln_sw_uart.o
-                0x0000033a                __vector_11
- .text._Z19initLocoNetHardwareP5LnBuf
-                0x000005d8       0x52 LoconetLib/utility/ln_sw_uart.o
-                0x000005d8                _Z19initLocoNetHardwareP5LnBuf
- .text.setup    0x0000062a       0x5e Sketch.o
-                0x0000062a                setup
- .text.loop     0x00000688        0x2 Sketch.o
-                0x00000688                loop
- .text.startup._GLOBAL__sub_I_uart
-                0x0000068a       0x22 Sketch.o
- .text.exit._GLOBAL__sub_D_uart
-                0x000006ac        0x8 Sketch.o
+                0x00000ebc      0x29e LoconetLib/utility/ln_sw_uart.o
+                0x00000ebc                __vector_11
+ .text.setup    0x0000115a      0x116 Sketch.o
+                0x0000115a                setup
+ .text.loop     0x00001270      0x14a Sketch.o
+                0x00001270                loop
+ .text.startup._GLOBAL__sub_I_ina1
+                0x000013ba       0x5e Sketch.o
+ .text.exit._GLOBAL__sub_D_ina1
+                0x00001418       0x30 Sketch.o
+ .text.twi_init
+                0x00001448       0x3c TrafficControl/Wire/utility/twi.o
+                0x00001448                twi_init
+ .text.twi_readFrom
+                0x00001484       0x90 TrafficControl/Wire/utility/twi.o
+                0x00001484                twi_readFrom
+ .text.twi_writeTo
+                0x00001514       0xac TrafficControl/Wire/utility/twi.o
+                0x00001514                twi_writeTo
  .text.twi_transmit
-                0x000006b4       0x50 TrafficControl/Wire/src/utility/twi.o
-                0x000006b4                twi_transmit
+                0x000015c0       0x32 TrafficControl/Wire/utility/twi.o
+                0x000015c0                twi_transmit
+ .text.twi_stop
+                0x000015f2       0x14 TrafficControl/Wire/utility/twi.o
+                0x000015f2                twi_stop
+ .text.twi_releaseBus
+                0x00001606        0xc TrafficControl/Wire/utility/twi.o
+                0x00001606                twi_releaseBus
+ .text.__vector_24
+                0x00001612      0x254 TrafficControl/Wire/utility/twi.o
+                0x00001612                __vector_24
  .text._ZN5Print17availableForWriteEv
-                0x00000704        0x6 TrafficControl/Wire/src/Wire.o
-                0x00000704                _ZN5Print17availableForWriteEv
+                0x00001866        0x6 TrafficControl/Wire/Wire.o
+                0x00001866                _ZN5Print17availableForWriteEv
  .text._ZN7TwoWire9availableEv
-                0x0000070a       0x10 TrafficControl/Wire/src/Wire.o
-                0x0000070a                _ZN7TwoWire9availableEv
+                0x0000186c       0x10 TrafficControl/Wire/Wire.o
+                0x0000186c                _ZN7TwoWire9availableEv
  .text._ZN7TwoWire4readEv
-                0x0000071a       0x28 TrafficControl/Wire/src/Wire.o
-                0x0000071a                _ZN7TwoWire4readEv
+                0x0000187c       0x28 TrafficControl/Wire/Wire.o
+                0x0000187c                _ZN7TwoWire4readEv
  .text._ZN7TwoWire4peekEv
-                0x00000742       0x1e TrafficControl/Wire/src/Wire.o
-                0x00000742                _ZN7TwoWire4peekEv
+                0x000018a4       0x1e TrafficControl/Wire/Wire.o
+                0x000018a4                _ZN7TwoWire4peekEv
  .text._ZN7TwoWire5flushEv
-                0x00000760        0x2 TrafficControl/Wire/src/Wire.o
-                0x00000760                _ZN7TwoWire5flushEv
+                0x000018c2        0x2 TrafficControl/Wire/Wire.o
+                0x000018c2                _ZN7TwoWire5flushEv
  .text._ZN7TwoWire5writeEPKhj
-                0x00000762       0x5a TrafficControl/Wire/src/Wire.o
-                0x00000762                _ZN7TwoWire5writeEPKhj
+                0x000018c4       0x58 TrafficControl/Wire/Wire.o
+                0x000018c4                _ZN7TwoWire5writeEPKhj
  .text._ZN7TwoWire5writeEh
-                0x000007bc       0x5e TrafficControl/Wire/src/Wire.o
-                0x000007bc                _ZN7TwoWire5writeEh
+                0x0000191c       0x5c TrafficControl/Wire/Wire.o
+                0x0000191c                _ZN7TwoWire5writeEh
  .text._ZN7TwoWireC2Ev
-                0x0000081a       0x20 TrafficControl/Wire/src/Wire.o
-                0x0000081a                _ZN7TwoWireC1Ev
-                0x0000081a                _ZN7TwoWireC2Ev
+                0x00001978       0x20 TrafficControl/Wire/Wire.o
+                0x00001978                _ZN7TwoWireC1Ev
+                0x00001978                _ZN7TwoWireC2Ev
+ .text._ZN7TwoWire5beginEv
+                0x00001998       0x12 TrafficControl/Wire/Wire.o
+                0x00001998                _ZN7TwoWire5beginEv
+ .text._ZN7TwoWire17beginTransmissionEh
+                0x000019aa       0x14 TrafficControl/Wire/Wire.o
+                0x000019aa                _ZN7TwoWire17beginTransmissionEh
+ .text._ZN7TwoWire15endTransmissionEh
+                0x000019be       0x24 TrafficControl/Wire/Wire.o
+                0x000019be                _ZN7TwoWire15endTransmissionEh
+ .text._ZN7TwoWire11requestFromEhhmhh
+                0x000019e2       0xa2 TrafficControl/Wire/Wire.o
+                0x000019e2                _ZN7TwoWire11requestFromEhhmhh
+ .text._ZN7TwoWire11requestFromEhhh
+                0x00001a84       0x1e TrafficControl/Wire/Wire.o
+                0x00001a84                _ZN7TwoWire11requestFromEhhh
+ .text._ZN7TwoWire15endTransmissionEv
+                0x00001aa2        0x4 TrafficControl/Wire/Wire.o
+                0x00001aa2                _ZN7TwoWire15endTransmissionEv
  .text.startup._GLOBAL__sub_I__ZN7TwoWire8rxBufferE
-                0x0000083a        0x8 TrafficControl/Wire/src/Wire.o
+                0x00001aa6        0x6 TrafficControl/Wire/Wire.o
+ .text.avr-libc.fplib
+                0x00001aac        0xa c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3.o)
+                0x00001aac                __subsf3
+                0x00001aae                __addsf3
+ .text.avr-libc.fplib
+                0x00001ab6       0xc0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(addsf3x.o)
+                0x00001ad0                __addsf3x
+ .text.avr-libc.fplib
+                0x00001b76        0x4 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3.o)
+                0x00001b76                __divsf3
+ .text.avr-libc.fplib
+                0x00001b7a       0xcc c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o)
+                0x00001b90                __divsf3x
+                0x00001b94                __divsf3_pse
+ .text.avr-libc.fplib
+                0x00001c46       0x7a c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(floatsisf.o)
+                0x00001c46                __floatunsisf
+                0x00001c4a                __floatsisf
+ .text.avr-libc.fplib
+                0x00001cc0        0xc c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_inf.o)
+                0x00001cc0                __fp_inf
+ .text.avr-libc.fplib
+                0x00001ccc        0x6 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_nan.o)
+                0x00001ccc                __fp_nan
+ .text.avr-libc.fplib
+                0x00001cd2        0xe c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscA.o)
+                0x00001cd2                __fp_pscA
+ .text.avr-libc.fplib
+                0x00001ce0        0xe c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscB.o)
+                0x00001ce0                __fp_pscB
+ .text.avr-libc.fplib
+                0x00001cee       0x22 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_round.o)
+                0x00001cee                __fp_round
+ .text.avr-libc.fplib
+                0x00001d10       0x44 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_split3.o)
+                0x00001d10                __fp_split3
+                0x00001d20                __fp_splitA
+ .text.avr-libc.fplib
+                0x00001d54        0xe c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_zero.o)
+                0x00001d54                __fp_zero
+                0x00001d56                __fp_szero
+ .text.avr-libc.fplib
+                0x00001d62        0x4 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3.o)
+                0x00001d62                __mulsf3
+ .text.avr-libc.fplib
+                0x00001d66       0xc2 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3x.o)
+                0x00001d7a                __mulsf3x
+                0x00001d7e                __mulsf3_pse
  .text._ZN14HardwareSerial9availableEv
-                0x00000842       0x18 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
-                0x00000842                _ZN14HardwareSerial9availableEv
+                0x00001e28       0x18 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
+                0x00001e28                _ZN14HardwareSerial9availableEv
  .text._ZN14HardwareSerial4peekEv
-                0x0000085a       0x1c D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
-                0x0000085a                _ZN14HardwareSerial4peekEv
+                0x00001e40       0x1c D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
+                0x00001e40                _ZN14HardwareSerial4peekEv
  .text._ZN14HardwareSerial4readEv
-                0x00000876       0x28 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
-                0x00000876                _ZN14HardwareSerial4readEv
+                0x00001e5c       0x28 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
+                0x00001e5c                _ZN14HardwareSerial4readEv
  .text._ZN14HardwareSerial17availableForWriteEv
-                0x0000089e       0x1e D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
-                0x0000089e                _ZN14HardwareSerial17availableForWriteEv
+                0x00001e84       0x1e D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
+                0x00001e84                _ZN14HardwareSerial17availableForWriteEv
  .text._Z14serialEventRunv
-                0x000008bc       0x3e D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
-                0x000008bc                _Z14serialEventRunv
+                0x00001ea2       0x3c D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
+                0x00001ea2                _Z14serialEventRunv
  .text._ZN14HardwareSerial17_tx_udr_empty_irqEv
-                0x000008fa       0x44 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
-                0x000008fa                _ZN14HardwareSerial17_tx_udr_empty_irqEv
+                0x00001ede       0x44 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
+                0x00001ede                _ZN14HardwareSerial17_tx_udr_empty_irqEv
  .text._ZN14HardwareSerial5writeEh
-                0x0000093e       0x9a D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
-                0x0000093e                _ZN14HardwareSerial5writeEh
+                0x00001f22       0x98 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
+                0x00001f22                _ZN14HardwareSerial5writeEh
  .text._ZN14HardwareSerial5flushEv
-                0x000009d8       0x44 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
-                0x000009d8                _ZN14HardwareSerial5flushEv
+                0x00001fba       0x42 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
+                0x00001fba                _ZN14HardwareSerial5flushEv
  .text._ZN14HardwareSerial5beginEmh
-                0x00000a1c       0xc0 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
-                0x00000a1c                _ZN14HardwareSerial5beginEmh
+                0x00001ffc       0xbc D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
+                0x00001ffc                _ZN14HardwareSerial5beginEmh
  .text.__vector_18
-                0x00000adc       0x64 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
-                0x00000adc                __vector_18
+                0x000020b8       0x64 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
+                0x000020b8                __vector_18
  .text.__vector_19
-                0x00000b40       0x4c D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
-                0x00000b40                __vector_19
+                0x0000211c       0x4a D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
+                0x0000211c                __vector_19
  .text._Z17Serial0_availablev
-                0x00000b8c       0x14 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
-                0x00000b8c                _Z17Serial0_availablev
+                0x00002166       0x12 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
+                0x00002166                _Z17Serial0_availablev
  .text.startup._GLOBAL__sub_I___vector_18
-                0x00000ba0       0x5a D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
+                0x00002178       0x5a D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
  .text.initVariant
-                0x00000bfa        0x2 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(main.o)
-                0x00000bfa                initVariant
+                0x000021d2        0x2 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(main.o)
+                0x000021d2                initVariant
  .text.startup.main
-                0x00000bfc       0x1e D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(main.o)
-                0x00000bfc                main
- .text._ZdlPv   0x00000c1a        0x4 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
-                0x00000c1a                _ZdlPv
+                0x000021d4       0x16 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(main.o)
+                0x000021d4                main
+ .text._Znwj    0x000021ea        0x2 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
+                0x000021ea                _Znwj
+ .text._ZdlPv   0x000021ec        0x2 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
+                0x000021ec                _ZdlPv
  .text._ZN5Print5writeEPKhj
-                0x00000c1e       0x54 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
-                0x00000c1e                _ZN5Print5writeEPKhj
+                0x000021ee       0x54 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
+                0x000021ee                _ZN5Print5writeEPKhj
  .text._ZN5Print5writeEPKc
-                0x00000c72       0x2a D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
-                0x00000c72                _ZN5Print5writeEPKc
+                0x00002242       0x2a D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
+                0x00002242                _ZN5Print5writeEPKc
  .text._ZN5Print5printEPKc
-                0x00000c9c        0x4 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
-                0x00000c9c                _ZN5Print5printEPKc
+                0x0000226c        0x2 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
+                0x0000226c                _ZN5Print5printEPKc
+ .text._ZN5Print5printEc
+                0x0000226e        0xe D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
+                0x0000226e                _ZN5Print5printEc
+ .text._ZN5Print7printlnEv
+                0x0000227c        0x6 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
+                0x0000227c                _ZN5Print7printlnEv
+ .text._ZN5Print7printlnEPKc
+                0x00002282       0x20 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
+                0x00002282                _ZN5Print7printlnEPKc
+ .text._ZN5Print11printNumberEmh
+                0x000022a2       0x8e D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
+                0x000022a2                _ZN5Print11printNumberEmh
+ .text._ZN5Print5printEmi
+                0x00002330       0x18 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
+                0x00002330                _ZN5Print5printEmi
+ .text._ZN5Print5printEji
+                0x00002348        0xa D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
+                0x00002348                _ZN5Print5printEji
+ .text._ZN5Print10printFloatEdh
+                0x00002352      0x18e D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
+                0x00002352                _ZN5Print10printFloatEdh
+ .text._ZN5Print5printEdi
+                0x000024e0        0x2 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
+                0x000024e0                _ZN5Print5printEdi
  .text.__vector_16
-                0x00000ca0       0x94 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
-                0x00000ca0                __vector_16
- .text.init     0x00000d34       0xaa D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
-                0x00000d34                init
- .text.pinMode  0x00000dde       0x78 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
-                0x00000dde                pinMode
+                0x000024e2       0x94 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
+                0x000024e2                __vector_16
+ .text.micros   0x00002576       0x4a D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
+                0x00002576                micros
+ .text.delay    0x000025c0       0x72 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
+                0x000025c0                delay
+ .text.delayMicroseconds
+                0x00002632       0x12 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
+                0x00002632                delayMicroseconds
+ .text.init     0x00002644       0xaa D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
+                0x00002644                init
+ .text.turnOffPWM
+                0x000026ee       0x70 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+ .text.pinMode  0x0000275e       0x78 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+                0x0000275e                pinMode
+ .text.digitalWrite
+                0x000027d6       0x5c D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+                0x000027d6                digitalWrite
+ .text.__empty  0x00002832        0x2 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(hooks.o)
+                0x00002832                yield
+ .text.avr-libc.fplib
+                0x00002834        0x8 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(cmpsf2.o)
+                0x00002834                __nesf2
+                0x00002834                __eqsf2
+                0x00002834                __cmpsf2
+                0x00002834                __ltsf2
+                0x00002834                __lesf2
+ .text.avr-libc.fplib
+                0x0000283c       0x58 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fixunssfsi.o)
+                0x0000283c                __fixunssfsi
+ .text.avr-libc.fplib
+                0x00002894       0x48 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_cmp.o)
+                0x00002894                __fp_cmp
+ .text.avr-libc.fplib
+                0x000028dc        0x8 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(gesf2.o)
+                0x000028dc                __gesf2
+                0x000028dc                __gtsf2
+ .text.avr-libc.fplib
+                0x000028e4        0x8 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(unordsf2.o)
+                0x000028e4                __unordsf2
  .text.libgcc.div
-                0x00000e56       0x44 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodsi4.o)
-                0x00000e56                __udivmodsi4
- .text.libgcc   0x00000e9a        0xc c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_tablejump2.o)
-                0x00000e9a                __tablejump2__
+                0x000028ec       0x44 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodsi4.o)
+                0x000028ec                __udivmodsi4
+ .text.libgcc   0x00002930        0xc c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_tablejump2.o)
+                0x00002930                __tablejump2__
  .text.avr-libc
-                0x00000ea6      0x242 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(malloc.o)
-                0x00000ea6                malloc
-                0x00000fd6                free
- .text.avr-libc
-                0x000010e8       0x58 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(vsnprintf_p.o)
-                0x000010e8                vsnprintf_P
- .text.avr-libc
-                0x00001140      0x3c2 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(vfprintf_std.o)
-                0x00001140                vfprintf
- .text.avr-libc
-                0x00001502       0x16 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(strnlen_P.o)
-                0x00001502                strnlen_P
- .text.avr-libc
-                0x00001518       0x16 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(strnlen.o)
-                0x00001518                strnlen
- .text.avr-libc
-                0x0000152e       0x78 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(fputc.o)
-                0x0000152e                fputc
- .text.avr-libc
-                0x000015a6       0xbc c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(ultoa_invert.o)
-                0x000015a6                __ultoa_invert
- .text.libgcc.prologue
-                0x00001662       0x38 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_prologue.o)
-                0x00001662                __prologue_saves__
- .text.libgcc.prologue
-                0x0000169a       0x36 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_epilogue.o)
-                0x0000169a                __epilogue_restores__
-                0x000016d0                . = ALIGN (0x2)
+                0x0000293c      0x242 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(malloc.o)
+                0x0000293c                malloc
+                0x00002a6c                free
+                0x00002b7e                . = ALIGN (0x2)
  *(.fini9)
- .fini9         0x000016d0        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
-                0x000016d0                _exit
-                0x000016d0                exit
+ .fini9         0x00002b7e        0x0 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+                0x00002b7e                _exit
+                0x00002b7e                exit
  *(.fini9)
  *(.fini8)
  *(.fini8)
  *(.fini7)
  *(.fini7)
  *(.fini6)
- .fini6         0x000016d0       0x16 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_dtors.o)
-                0x000016d0                __do_global_dtors
+ .fini6         0x00002b7e       0x14 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_dtors.o)
+                0x00002b7e                __do_global_dtors
  *(.fini6)
  *(.fini5)
  *(.fini5)
@@ -1636,11 +1642,11 @@ END GROUP
  *(.fini1)
  *(.fini1)
  *(.fini0)
- .fini0         0x000016e6        0x4 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ .fini0         0x00002b92        0x4 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
  *(.fini0)
-                0x000016ea                _etext = .
+                0x00002b96                _etext = .
 
-.data           0x00800100       0x2a load address 0x000016ea
+.data           0x00800100       0xbe load address 0x00002b96
                 0x00800100                PROVIDE (__data_start, .)
  *(.data)
  .data          0x00800100        0x6 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(malloc.o)
@@ -1651,113 +1657,162 @@ END GROUP
  *(.gnu.linkonce.d*)
  *(.rodata)
  *(.rodata*)
+ .rodata.str1.1
+                0x00800106       0x84 Sketch.o
  .rodata._ZTV7TwoWire
-                0x00800106       0x12 TrafficControl/Wire/src/Wire.o
-                0x00800106                _ZTV7TwoWire
+                0x0080018a       0x12 TrafficControl/Wire/Wire.o
+                0x0080018a                _ZTV7TwoWire
  .rodata._ZTV14HardwareSerial
-                0x00800118       0x12 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
-                0x00800118                _ZTV14HardwareSerial
+                0x0080019c       0x12 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
+                0x0080019c                _ZTV14HardwareSerial
+ .rodata.str1.1
+                0x008001ae        0xf D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
  *(.gnu.linkonce.r*)
-                0x0080012a                . = ALIGN (0x2)
-                0x0080012a                _edata = .
-                0x0080012a                PROVIDE (__data_end, .)
+                0x008001be                . = ALIGN (0x2)
+ *fill*         0x008001bd        0x1 
+                0x008001be                _edata = .
+                0x008001be                PROVIDE (__data_end, .)
 
-.bss            0x0080012a      0x2a2
-                0x0080012a                PROVIDE (__bss_start, .)
+.bss            0x008001be      0x234
+                0x008001be                PROVIDE (__bss_start, .)
  *(.bss)
  *(.bss*)
- .bss.LocoNet   0x0080012a      0x109 LoconetLib/LocoNet.o
-                0x0080012a                LocoNet
- .bss.txPin     0x00800233        0x1 LoconetLib/utility/ln_sw_uart.o
-                0x00800233                txPin
- .bss.txPort    0x00800234        0x2 LoconetLib/utility/ln_sw_uart.o
-                0x00800234                txPort
+ .bss._ZN8SPIClass13interruptSaveE
+                0x008001be        0x1 TrafficControl/SPI.o
+                0x008001be                _ZN8SPIClass13interruptSaveE
+ .bss._ZN8SPIClass13interruptMaskE
+                0x008001bf        0x1 TrafficControl/SPI.o
+                0x008001bf                _ZN8SPIClass13interruptMaskE
+ .bss._ZN8SPIClass13interruptModeE
+                0x008001c0        0x1 TrafficControl/SPI.o
+                0x008001c0                _ZN8SPIClass13interruptModeE
+ .bss.txPin     0x008001c1        0x1 LoconetLib/utility/ln_sw_uart.o
+                0x008001c1                txPin
+ .bss.txPort    0x008001c2        0x2 LoconetLib/utility/ln_sw_uart.o
+                0x008001c2                txPort
  .bss.lnTxSuccess
-                0x00800236        0x1 LoconetLib/utility/ln_sw_uart.o
-                0x00800236                lnTxSuccess
+                0x008001c4        0x1 LoconetLib/utility/ln_sw_uart.o
+                0x008001c4                lnTxSuccess
  .bss.lnTxLength
-                0x00800237        0x1 LoconetLib/utility/ln_sw_uart.o
-                0x00800237                lnTxLength
+                0x008001c5        0x1 LoconetLib/utility/ln_sw_uart.o
+                0x008001c5                lnTxLength
  .bss.lnTxIndex
-                0x00800238        0x1 LoconetLib/utility/ln_sw_uart.o
-                0x00800238                lnTxIndex
- .bss.lnTxData  0x00800239        0x2 LoconetLib/utility/ln_sw_uart.o
-                0x00800239                lnTxData
+                0x008001c6        0x1 LoconetLib/utility/ln_sw_uart.o
+                0x008001c6                lnTxIndex
+ .bss.lnTxData  0x008001c7        0x2 LoconetLib/utility/ln_sw_uart.o
+                0x008001c7                lnTxData
  .bss.lnRxBuffer
-                0x0080023b        0x2 LoconetLib/utility/ln_sw_uart.o
-                0x0080023b                lnRxBuffer
+                0x008001c9        0x2 LoconetLib/utility/ln_sw_uart.o
+                0x008001c9                lnRxBuffer
  .bss.lnCompareTarget
-                0x0080023d        0x2 LoconetLib/utility/ln_sw_uart.o
-                0x0080023d                lnCompareTarget
+                0x008001cb        0x2 LoconetLib/utility/ln_sw_uart.o
+                0x008001cb                lnCompareTarget
  .bss.lnCurrentByte
-                0x0080023f        0x1 LoconetLib/utility/ln_sw_uart.o
-                0x0080023f                lnCurrentByte
+                0x008001cd        0x1 LoconetLib/utility/ln_sw_uart.o
+                0x008001cd                lnCurrentByte
  .bss.lnBitCount
-                0x00800240        0x1 LoconetLib/utility/ln_sw_uart.o
-                0x00800240                lnBitCount
- .bss.lnState   0x00800241        0x1 LoconetLib/utility/ln_sw_uart.o
-                0x00800241                lnState
- .bss.ina219    0x00800242       0x10 Sketch.o
-                0x00800242                ina219
- .bss.loco      0x00800252       0x18 Sketch.o
-                0x00800252                loco
- .bss.timer     0x0080026a        0x3 Sketch.o
-                0x0080026a                timer
- .bss.uart      0x0080026d       0x42 Sketch.o
-                0x0080026d                uart
+                0x008001ce        0x1 LoconetLib/utility/ln_sw_uart.o
+                0x008001ce                lnBitCount
+ .bss.lnState   0x008001cf        0x1 LoconetLib/utility/ln_sw_uart.o
+                0x008001cf                lnState
+ .bss.cap       0x008001d0        0x4 Sketch.o
+                0x008001d0                cap
+ .bss.charger4  0x008001d4       0x1d Sketch.o
+                0x008001d4                charger4
+ .bss.charger3  0x008001f1       0x1d Sketch.o
+                0x008001f1                charger3
+ .bss.charger2  0x0080020e       0x1d Sketch.o
+                0x0080020e                charger2
+ .bss.charger1  0x0080022b       0x1d Sketch.o
+                0x0080022b                charger1
+ .bss.ina4      0x00800248       0x10 Sketch.o
+                0x00800248                ina4
+ .bss.ina3      0x00800258       0x10 Sketch.o
+                0x00800258                ina3
+ .bss.ina2      0x00800268       0x10 Sketch.o
+                0x00800268                ina2
+ .bss.ina1      0x00800278       0x10 Sketch.o
+                0x00800278                ina1
+ .bss.twi_error
+                0x00800288        0x1 TrafficControl/Wire/utility/twi.o
+ .bss.twi_rxBufferIndex
+                0x00800289        0x1 TrafficControl/Wire/utility/twi.o
+ .bss.twi_rxBuffer
+                0x0080028a       0x20 TrafficControl/Wire/utility/twi.o
  .bss.twi_txBufferLength
-                0x008002af        0x1 TrafficControl/Wire/src/utility/twi.o
+                0x008002aa        0x1 TrafficControl/Wire/utility/twi.o
+ .bss.twi_txBufferIndex
+                0x008002ab        0x1 TrafficControl/Wire/utility/twi.o
  .bss.twi_txBuffer
-                0x008002b0       0x20 TrafficControl/Wire/src/utility/twi.o
+                0x008002ac       0x20 TrafficControl/Wire/utility/twi.o
+ .bss.twi_masterBufferLength
+                0x008002cc        0x1 TrafficControl/Wire/utility/twi.o
+ .bss.twi_masterBufferIndex
+                0x008002cd        0x1 TrafficControl/Wire/utility/twi.o
+ .bss.twi_masterBuffer
+                0x008002ce       0x20 TrafficControl/Wire/utility/twi.o
+ .bss.twi_onSlaveReceive
+                0x008002ee        0x2 TrafficControl/Wire/utility/twi.o
+ .bss.twi_onSlaveTransmit
+                0x008002f0        0x2 TrafficControl/Wire/utility/twi.o
+ .bss.twi_inRepStart
+                0x008002f2        0x1 TrafficControl/Wire/utility/twi.o
+ .bss.twi_sendStop
+                0x008002f3        0x1 TrafficControl/Wire/utility/twi.o
+ .bss.twi_slarw
+                0x008002f4        0x1 TrafficControl/Wire/utility/twi.o
  .bss.twi_state
-                0x008002d0        0x1 TrafficControl/Wire/src/utility/twi.o
- .bss.Wire      0x008002d1        0xc TrafficControl/Wire/src/Wire.o
-                0x008002d1                Wire
+                0x008002f5        0x1 TrafficControl/Wire/utility/twi.o
+ .bss.Wire      0x008002f6        0xc TrafficControl/Wire/Wire.o
+                0x008002f6                Wire
  .bss._ZN7TwoWire12transmittingE
-                0x008002dd        0x1 TrafficControl/Wire/src/Wire.o
-                0x008002dd                _ZN7TwoWire12transmittingE
+                0x00800302        0x1 TrafficControl/Wire/Wire.o
+                0x00800302                _ZN7TwoWire12transmittingE
  .bss._ZN7TwoWire14txBufferLengthE
-                0x008002de        0x1 TrafficControl/Wire/src/Wire.o
-                0x008002de                _ZN7TwoWire14txBufferLengthE
+                0x00800303        0x1 TrafficControl/Wire/Wire.o
+                0x00800303                _ZN7TwoWire14txBufferLengthE
  .bss._ZN7TwoWire13txBufferIndexE
-                0x008002df        0x1 TrafficControl/Wire/src/Wire.o
-                0x008002df                _ZN7TwoWire13txBufferIndexE
+                0x00800304        0x1 TrafficControl/Wire/Wire.o
+                0x00800304                _ZN7TwoWire13txBufferIndexE
  .bss._ZN7TwoWire8txBufferE
-                0x008002e0       0x20 TrafficControl/Wire/src/Wire.o
-                0x008002e0                _ZN7TwoWire8txBufferE
+                0x00800305       0x20 TrafficControl/Wire/Wire.o
+                0x00800305                _ZN7TwoWire8txBufferE
+ .bss._ZN7TwoWire9txAddressE
+                0x00800325        0x1 TrafficControl/Wire/Wire.o
+                0x00800325                _ZN7TwoWire9txAddressE
  .bss._ZN7TwoWire14rxBufferLengthE
-                0x00800300        0x1 TrafficControl/Wire/src/Wire.o
-                0x00800300                _ZN7TwoWire14rxBufferLengthE
+                0x00800326        0x1 TrafficControl/Wire/Wire.o
+                0x00800326                _ZN7TwoWire14rxBufferLengthE
  .bss._ZN7TwoWire13rxBufferIndexE
-                0x00800301        0x1 TrafficControl/Wire/src/Wire.o
-                0x00800301                _ZN7TwoWire13rxBufferIndexE
+                0x00800327        0x1 TrafficControl/Wire/Wire.o
+                0x00800327                _ZN7TwoWire13rxBufferIndexE
  .bss._ZN7TwoWire8rxBufferE
-                0x00800302       0x20 TrafficControl/Wire/src/Wire.o
-                0x00800302                _ZN7TwoWire8rxBufferE
- .bss.Serial    0x00800322       0x9d D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
-                0x00800322                Serial
+                0x00800328       0x20 TrafficControl/Wire/Wire.o
+                0x00800328                _ZN7TwoWire8rxBufferE
+ .bss.Serial    0x00800348       0x9d D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
+                0x00800348                Serial
  .bss.timer0_fract
-                0x008003bf        0x1 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
+                0x008003e5        0x1 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
  .bss.timer0_millis
-                0x008003c0        0x4 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
-                0x008003c0                timer0_millis
+                0x008003e6        0x4 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
+                0x008003e6                timer0_millis
  .bss.timer0_overflow_count
-                0x008003c4        0x4 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
-                0x008003c4                timer0_overflow_count
+                0x008003ea        0x4 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
+                0x008003ea                timer0_overflow_count
  *(COMMON)
- COMMON         0x008003c8        0x4 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(malloc.o)
-                0x008003c8                __brkval
-                0x008003ca                __flp
-                0x008003cc                PROVIDE (__bss_end, .)
-                0x000016ea                __data_load_start = LOADADDR (.data)
-                0x00001714                __data_load_end = (__data_load_start + SIZEOF (.data))
+ COMMON         0x008003ee        0x4 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(malloc.o)
+                0x008003ee                __brkval
+                0x008003f0                __flp
+                0x008003f2                PROVIDE (__bss_end, .)
+                0x00002b96                __data_load_start = LOADADDR (.data)
+                0x00002c54                __data_load_end = (__data_load_start + SIZEOF (.data))
 
-.noinit         0x008003cc        0x0
+.noinit         0x008003f2        0x0
                 [!provide]                PROVIDE (__noinit_start, .)
  *(.noinit*)
                 [!provide]                PROVIDE (__noinit_end, .)
-                0x008003cc                _end = .
-                0x008003cc                PROVIDE (__heap_start, .)
+                0x008003f2                _end = .
+                0x008003f2                PROVIDE (__heap_start, .)
 
 .eeprom         0x00810000        0x0
  *(.eeprom*)
@@ -1796,19 +1851,20 @@ END GROUP
 .stab.indexstr
  *(.stab.indexstr)
 
-.comment        0x00000000       0x5c
+.comment        0x00000000       0x30
  *(.comment)
- .comment       0x00000000       0x30 TrafficControl/Adafruit_INA219.o
+ .comment       0x00000000       0x30 TrafficControl/Adafruit_BusIO_Register.o
                                  0x31 (size before relaxing)
- .comment       0x00000030       0x31 TrafficControl/LocoPacket.o
- .comment       0x00000030       0x31 TrafficControl/Timer.o
- .comment       0x00000030       0x31 TrafficControl/UART.o
- .comment       0x00000030       0x31 LoconetLib/LocoNet.o
- .comment       0x00000030       0x31 LoconetLib/utility/ln_buf.o
+ .comment       0x00000030       0x31 TrafficControl/Adafruit_GenericDevice.o
+ .comment       0x00000030       0x31 TrafficControl/Adafruit_I2CDevice.o
+ .comment       0x00000030       0x31 TrafficControl/Adafruit_INA219.o
+ .comment       0x00000030       0x31 TrafficControl/Adafruit_SPIDevice.o
+ .comment       0x00000030       0x31 TrafficControl/Logic.o
+ .comment       0x00000030       0x31 TrafficControl/SPI.o
  .comment       0x00000030       0x31 LoconetLib/utility/ln_sw_uart.o
  .comment       0x00000030       0x31 Sketch.o
- .comment       0x00000030       0x31 TrafficControl/Wire/src/utility/twi.o
- .comment       0x00000030       0x31 TrafficControl/Wire/src/Wire.o
+ .comment       0x00000030       0x31 TrafficControl/Wire/utility/twi.o
+ .comment       0x00000030       0x31 TrafficControl/Wire/Wire.o
  .comment       0x00000030       0x31 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
  .comment       0x00000030       0x31 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
  .comment       0x00000030       0x31 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(main.o)
@@ -1816,11 +1872,8 @@ END GROUP
  .comment       0x00000030       0x31 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
  .comment       0x00000030       0x31 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
  .comment       0x00000030       0x31 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+ .comment       0x00000030       0x31 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(hooks.o)
  .comment       0x00000030       0x31 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(malloc.o)
- .comment       0x00000030       0x31 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(vsnprintf_p.o)
- .comment       0x00000030       0x2c c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(vfprintf_std.o)
-                                 0x2d (size before relaxing)
- .comment       0x0000005c       0x31 c:/program files (x86)/atmel/studio/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(fputc.o)
 
 .note.gnu.avr.deviceinfo
                 0x00000000       0x40
@@ -1842,185 +1895,202 @@ END GROUP
 .debug_sfnames
  *(.debug_sfnames)
 
-.debug_aranges  0x00000000      0x8b0
+.debug_aranges  0x00000000      0x790
  *(.debug_aranges)
  .debug_aranges
-                0x00000000       0xa0 TrafficControl/Adafruit_INA219.o
+                0x00000000       0xb8 TrafficControl/Adafruit_BusIO_Register.o
  .debug_aranges
-                0x000000a0       0x58 TrafficControl/LocoPacket.o
+                0x000000b8       0x50 TrafficControl/Adafruit_GenericDevice.o
  .debug_aranges
-                0x000000f8       0x20 TrafficControl/Timer.o
+                0x00000108       0x68 TrafficControl/Adafruit_I2CDevice.o
  .debug_aranges
-                0x00000118       0x50 TrafficControl/UART.o
+                0x00000170       0xa0 TrafficControl/Adafruit_INA219.o
  .debug_aranges
-                0x00000168      0x260 LoconetLib/LocoNet.o
+                0x00000210       0x90 TrafficControl/Adafruit_SPIDevice.o
  .debug_aranges
-                0x000003c8       0x38 LoconetLib/utility/ln_buf.o
+                0x000002a0       0x20 TrafficControl/Logic.o
  .debug_aranges
-                0x00000400       0x40 LoconetLib/utility/ln_sw_uart.o
+                0x000002c0       0x38 TrafficControl/SPI.o
  .debug_aranges
-                0x00000440       0x38 Sketch.o
+                0x000002f8       0x40 LoconetLib/utility/ln_sw_uart.o
  .debug_aranges
-                0x00000478       0x98 TrafficControl/Wire/src/utility/twi.o
+                0x00000338       0x38 Sketch.o
  .debug_aranges
-                0x00000510      0x110 TrafficControl/Wire/src/Wire.o
+                0x00000370       0x78 TrafficControl/Wire/utility/twi.o
  .debug_aranges
-                0x00000620       0x68 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
+                0x000003e8       0xf8 TrafficControl/Wire/Wire.o
  .debug_aranges
-                0x00000688       0x48 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
+                0x000004e0       0x68 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
  .debug_aranges
-                0x000006d0       0x30 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(main.o)
+                0x00000548       0x48 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
  .debug_aranges
-                0x00000700       0x30 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
+                0x00000590       0x30 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(main.o)
  .debug_aranges
-                0x00000730      0x100 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
+                0x000005c0       0x30 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
  .debug_aranges
-                0x00000830       0x48 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
+                0x000005f0      0x100 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
  .debug_aranges
-                0x00000878       0x38 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+                0x000006f0       0x48 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
+ .debug_aranges
+                0x00000738       0x38 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+ .debug_aranges
+                0x00000770       0x20 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(hooks.o)
 
 .debug_pubnames
  *(.debug_pubnames)
 
-.debug_info     0x00000000    0x19e8b
+.debug_info     0x00000000    0x16c9a
  *(.debug_info .gnu.linkonce.wi.*)
  .debug_info    0x00000000      0x8ea C:/Program Files (x86)/Atmel/Studio/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega328pb/avr5/crtatmega328pb.o
- .debug_info    0x000008ea     0x33dc TrafficControl/Adafruit_INA219.o
- .debug_info    0x00003cc6     0x1a33 TrafficControl/LocoPacket.o
- .debug_info    0x000056f9       0xff TrafficControl/Timer.o
- .debug_info    0x000057f8      0x7ba TrafficControl/UART.o
- .debug_info    0x00005fb2     0x5539 LoconetLib/LocoNet.o
- .debug_info    0x0000b4eb     0x11cf LoconetLib/utility/ln_buf.o
- .debug_info    0x0000c6ba     0x13f6 LoconetLib/utility/ln_sw_uart.o
- .debug_info    0x0000dab0     0x21f6 Sketch.o
- .debug_info    0x0000fca6      0x8e3 TrafficControl/Wire/src/utility/twi.o
- .debug_info    0x00010589     0x2910 TrafficControl/Wire/src/Wire.o
- .debug_info    0x00012e99     0x1fa1 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
- .debug_info    0x00014e3a     0x1b16 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
- .debug_info    0x00016950      0x237 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(main.o)
- .debug_info    0x00016b87      0x15f D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
- .debug_info    0x00016ce6     0x28ff D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
- .debug_info    0x000195e5      0x2cb D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
- .debug_info    0x000198b0      0x5db D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+ .debug_info    0x000008ea     0x302f TrafficControl/Adafruit_BusIO_Register.o
+ .debug_info    0x00003919      0x6e8 TrafficControl/Adafruit_GenericDevice.o
+ .debug_info    0x00004001      0xa6f TrafficControl/Adafruit_I2CDevice.o
+ .debug_info    0x00004a70     0x33dc TrafficControl/Adafruit_INA219.o
+ .debug_info    0x00007e4c     0x1788 TrafficControl/Adafruit_SPIDevice.o
+ .debug_info    0x000095d4      0xb03 TrafficControl/Logic.o
+ .debug_info    0x0000a0d7      0x66c TrafficControl/SPI.o
+ .debug_info    0x0000a743     0x13f6 LoconetLib/utility/ln_sw_uart.o
+ .debug_info    0x0000bb39     0x13d1 Sketch.o
+ .debug_info    0x0000cf0a      0x5cd TrafficControl/Wire/utility/twi.o
+ .debug_info    0x0000d4d7     0x2793 TrafficControl/Wire/Wire.o
+ .debug_info    0x0000fc6a     0x1fa1 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
+ .debug_info    0x00011c0b     0x1b16 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
+ .debug_info    0x00013721      0x237 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(main.o)
+ .debug_info    0x00013958      0x15f D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
+ .debug_info    0x00013ab7     0x28ff D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
+ .debug_info    0x000163b6      0x2cb D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
+ .debug_info    0x00016681      0x5db D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+ .debug_info    0x00016c5c       0x3e D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(hooks.o)
 
-.debug_abbrev   0x00000000     0x3dbb
+.debug_abbrev   0x00000000     0x427e
  *(.debug_abbrev)
  .debug_abbrev  0x00000000      0x86e C:/Program Files (x86)/Atmel/Studio/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega328pb/avr5/crtatmega328pb.o
- .debug_abbrev  0x0000086e      0x505 TrafficControl/Adafruit_INA219.o
- .debug_abbrev  0x00000d73      0x348 TrafficControl/LocoPacket.o
- .debug_abbrev  0x000010bb       0xbe TrafficControl/Timer.o
- .debug_abbrev  0x00001179      0x336 TrafficControl/UART.o
- .debug_abbrev  0x000014af      0x600 LoconetLib/LocoNet.o
- .debug_abbrev  0x00001aaf      0x1d8 LoconetLib/utility/ln_buf.o
- .debug_abbrev  0x00001c87      0x282 LoconetLib/utility/ln_sw_uart.o
- .debug_abbrev  0x00001f09      0x46e Sketch.o
- .debug_abbrev  0x00002377      0x30e TrafficControl/Wire/src/utility/twi.o
- .debug_abbrev  0x00002685      0x563 TrafficControl/Wire/src/Wire.o
- .debug_abbrev  0x00002be8      0x4c6 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
- .debug_abbrev  0x000030ae      0x3ce D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
- .debug_abbrev  0x0000347c      0x12d D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(main.o)
- .debug_abbrev  0x000035a9      0x109 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
- .debug_abbrev  0x000036b2      0x47a D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
- .debug_abbrev  0x00003b2c      0x146 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
- .debug_abbrev  0x00003c72      0x149 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+ .debug_abbrev  0x0000086e      0x595 TrafficControl/Adafruit_BusIO_Register.o
+ .debug_abbrev  0x00000e03      0x20a TrafficControl/Adafruit_GenericDevice.o
+ .debug_abbrev  0x0000100d      0x357 TrafficControl/Adafruit_I2CDevice.o
+ .debug_abbrev  0x00001364      0x505 TrafficControl/Adafruit_INA219.o
+ .debug_abbrev  0x00001869      0x43a TrafficControl/Adafruit_SPIDevice.o
+ .debug_abbrev  0x00001ca3      0x2f7 TrafficControl/Logic.o
+ .debug_abbrev  0x00001f9a      0x283 TrafficControl/SPI.o
+ .debug_abbrev  0x0000221d      0x282 LoconetLib/utility/ln_sw_uart.o
+ .debug_abbrev  0x0000249f      0x401 Sketch.o
+ .debug_abbrev  0x000028a0      0x260 TrafficControl/Wire/utility/twi.o
+ .debug_abbrev  0x00002b00      0x581 TrafficControl/Wire/Wire.o
+ .debug_abbrev  0x00003081      0x4c6 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
+ .debug_abbrev  0x00003547      0x3ce D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
+ .debug_abbrev  0x00003915      0x12d D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(main.o)
+ .debug_abbrev  0x00003a42      0x109 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
+ .debug_abbrev  0x00003b4b      0x47a D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
+ .debug_abbrev  0x00003fc5      0x146 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
+ .debug_abbrev  0x0000410b      0x149 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+ .debug_abbrev  0x00004254       0x2a D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(hooks.o)
 
-.debug_line     0x00000000     0x5677
+.debug_line     0x00000000     0x4974
  *(.debug_line .debug_line.* .debug_line_end)
  .debug_line    0x00000000      0x1a6 C:/Program Files (x86)/Atmel/Studio/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega328pb/avr5/crtatmega328pb.o
- .debug_line    0x000001a6      0x52e TrafficControl/Adafruit_INA219.o
- .debug_line    0x000006d4      0x3e7 TrafficControl/LocoPacket.o
- .debug_line    0x00000abb       0xd2 TrafficControl/Timer.o
- .debug_line    0x00000b8d      0x3bf TrafficControl/UART.o
- .debug_line    0x00000f4c     0x1a87 LoconetLib/LocoNet.o
- .debug_line    0x000029d3      0x279 LoconetLib/utility/ln_buf.o
- .debug_line    0x00002c4c      0x46b LoconetLib/utility/ln_sw_uart.o
- .debug_line    0x000030b7      0x2f7 Sketch.o
- .debug_line    0x000033ae      0x6e0 TrafficControl/Wire/src/utility/twi.o
- .debug_line    0x00003a8e      0x633 TrafficControl/Wire/src/Wire.o
- .debug_line    0x000040c1      0x4d9 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
- .debug_line    0x0000459a      0x28c D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
- .debug_line    0x00004826      0x165 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(main.o)
- .debug_line    0x0000498b      0x145 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
- .debug_line    0x00004ad0      0x685 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
- .debug_line    0x00005155      0x2be D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
- .debug_line    0x00005413      0x264 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+ .debug_line    0x000001a6      0x6dd TrafficControl/Adafruit_BusIO_Register.o
+ .debug_line    0x00000883      0x2bd TrafficControl/Adafruit_GenericDevice.o
+ .debug_line    0x00000b40      0x3a7 TrafficControl/Adafruit_I2CDevice.o
+ .debug_line    0x00000ee7      0x52a TrafficControl/Adafruit_INA219.o
+ .debug_line    0x00001411      0x6f3 TrafficControl/Adafruit_SPIDevice.o
+ .debug_line    0x00001b04      0x262 TrafficControl/Logic.o
+ .debug_line    0x00001d66      0x2e7 TrafficControl/SPI.o
+ .debug_line    0x0000204d      0x46b LoconetLib/utility/ln_sw_uart.o
+ .debug_line    0x000024b8      0x3de Sketch.o
+ .debug_line    0x00002896      0x507 TrafficControl/Wire/utility/twi.o
+ .debug_line    0x00002d9d      0x5e0 TrafficControl/Wire/Wire.o
+ .debug_line    0x0000337d      0x4d9 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
+ .debug_line    0x00003856      0x28c D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
+ .debug_line    0x00003ae2      0x165 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(main.o)
+ .debug_line    0x00003c47      0x145 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
+ .debug_line    0x00003d8c      0x685 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
+ .debug_line    0x00004411      0x2be D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
+ .debug_line    0x000046cf      0x264 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+ .debug_line    0x00004933       0x41 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(hooks.o)
 
-.debug_frame    0x00000000     0x1ac8
+.debug_frame    0x00000000     0x1784
  *(.debug_frame)
- .debug_frame   0x00000000      0x298 TrafficControl/Adafruit_INA219.o
- .debug_frame   0x00000298       0xe0 TrafficControl/LocoPacket.o
- .debug_frame   0x00000378       0x24 TrafficControl/Timer.o
- .debug_frame   0x0000039c      0x138 TrafficControl/UART.o
- .debug_frame   0x000004d4      0x7a8 LoconetLib/LocoNet.o
- .debug_frame   0x00000c7c       0xb4 LoconetLib/utility/ln_buf.o
- .debug_frame   0x00000d30       0xcc LoconetLib/utility/ln_sw_uart.o
- .debug_frame   0x00000dfc       0x80 Sketch.o
- .debug_frame   0x00000e7c      0x208 TrafficControl/Wire/src/utility/twi.o
- .debug_frame   0x00001084      0x2b0 TrafficControl/Wire/src/Wire.o
- .debug_frame   0x00001334      0x110 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
- .debug_frame   0x00001444       0xe0 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
- .debug_frame   0x00001524       0x54 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(main.o)
- .debug_frame   0x00001578       0x64 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
- .debug_frame   0x000015dc      0x3ac D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
- .debug_frame   0x00001988       0xc4 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
- .debug_frame   0x00001a4c       0x7c D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+ .debug_frame   0x00000000      0x298 TrafficControl/Adafruit_BusIO_Register.o
+ .debug_frame   0x00000298       0xb0 TrafficControl/Adafruit_GenericDevice.o
+ .debug_frame   0x00000348      0x1a8 TrafficControl/Adafruit_I2CDevice.o
+ .debug_frame   0x000004f0      0x298 TrafficControl/Adafruit_INA219.o
+ .debug_frame   0x00000788      0x2ac TrafficControl/Adafruit_SPIDevice.o
+ .debug_frame   0x00000a34       0x44 TrafficControl/Logic.o
+ .debug_frame   0x00000a78       0x5c TrafficControl/SPI.o
+ .debug_frame   0x00000ad4       0xcc LoconetLib/utility/ln_sw_uart.o
+ .debug_frame   0x00000ba0       0x84 Sketch.o
+ .debug_frame   0x00000c24      0x124 TrafficControl/Wire/utility/twi.o
+ .debug_frame   0x00000d48      0x284 TrafficControl/Wire/Wire.o
+ .debug_frame   0x00000fcc      0x110 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
+ .debug_frame   0x000010dc       0xe0 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
+ .debug_frame   0x000011bc       0x54 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(main.o)
+ .debug_frame   0x00001210       0x64 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
+ .debug_frame   0x00001274      0x3ac D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
+ .debug_frame   0x00001620       0xc4 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
+ .debug_frame   0x000016e4       0x7c D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+ .debug_frame   0x00001760       0x24 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(hooks.o)
 
-.debug_str      0x00000000     0x67d6
+.debug_str      0x00000000     0x4f98
  *(.debug_str)
  .debug_str     0x00000000      0x318 C:/Program Files (x86)/Atmel/Studio/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega328pb/avr5/crtatmega328pb.o
- .debug_str     0x00000318     0x2aca TrafficControl/Adafruit_INA219.o
-                               0x2c46 (size before relaxing)
- .debug_str     0x00002de2      0xac0 TrafficControl/LocoPacket.o
-                                0xda3 (size before relaxing)
- .debug_str     0x000038a2       0x54 TrafficControl/Timer.o
-                                0x20c (size before relaxing)
- .debug_str     0x000038f6      0x1a3 TrafficControl/UART.o
-                                0x479 (size before relaxing)
- .debug_str     0x00003a99     0x17e1 LoconetLib/LocoNet.o
-                               0x24f4 (size before relaxing)
- .debug_str     0x0000527a       0x6d LoconetLib/utility/ln_buf.o
-                                0x774 (size before relaxing)
- .debug_str     0x000052e7       0xd6 LoconetLib/utility/ln_sw_uart.o
-                                0x97f (size before relaxing)
- .debug_str     0x000053bd       0x8e Sketch.o
-                               0x1885 (size before relaxing)
- .debug_str     0x0000544b      0x3e1 TrafficControl/Wire/src/utility/twi.o
-                                0x4f9 (size before relaxing)
- .debug_str     0x0000582c      0x67a TrafficControl/Wire/src/Wire.o
-                               0x19a8 (size before relaxing)
- .debug_str     0x00005ea6      0x400 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
+ .debug_str     0x00000318     0x2348 TrafficControl/Adafruit_BusIO_Register.o
+                               0x24e5 (size before relaxing)
+ .debug_str     0x00002660       0x99 TrafficControl/Adafruit_GenericDevice.o
+                                0x55f (size before relaxing)
+ .debug_str     0x000026f9      0x1b1 TrafficControl/Adafruit_I2CDevice.o
+                                0x657 (size before relaxing)
+ .debug_str     0x000028aa      0x98b TrafficControl/Adafruit_INA219.o
+                               0x2c4e (size before relaxing)
+ .debug_str     0x00003235      0x1c7 TrafficControl/Adafruit_SPIDevice.o
+                                0xc12 (size before relaxing)
+ .debug_str     0x000033fc       0x6f TrafficControl/Logic.o
+                                0xc55 (size before relaxing)
+ .debug_str     0x0000346b       0xb2 TrafficControl/SPI.o
+                                0x698 (size before relaxing)
+ .debug_str     0x0000351d      0x69c LoconetLib/utility/ln_sw_uart.o
+                                0x96f (size before relaxing)
+ .debug_str     0x00003bb9      0x16c Sketch.o
+                                0xe28 (size before relaxing)
+ .debug_str     0x00003d25      0x2a5 TrafficControl/Wire/utility/twi.o
+                                0x395 (size before relaxing)
+ .debug_str     0x00003fca      0x4ee TrafficControl/Wire/Wire.o
+                               0x18a3 (size before relaxing)
+ .debug_str     0x000044b8      0x51c D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
                                0x1658 (size before relaxing)
- .debug_str     0x000062a6       0x47 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
+ .debug_str     0x000049d4       0x47 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
                                0x1403 (size before relaxing)
- .debug_str     0x000062ed       0x37 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(main.o)
+ .debug_str     0x00004a1b       0x37 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(main.o)
                                 0x2af (size before relaxing)
- .debug_str     0x00006324       0x4c D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
+ .debug_str     0x00004a52       0x58 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
                                 0x1da (size before relaxing)
- .debug_str     0x00006370      0x379 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
+ .debug_str     0x00004aaa      0x33f D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
                                0x123d (size before relaxing)
- .debug_str     0x000066e9       0x78 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
+ .debug_str     0x00004de9      0x13b D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
                                 0x245 (size before relaxing)
- .debug_str     0x00006761       0x75 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+ .debug_str     0x00004f24       0x58 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
                                 0x2aa (size before relaxing)
+ .debug_str     0x00004f7c       0x1c D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(hooks.o)
+                                0x13a (size before relaxing)
 
-.debug_loc      0x00000000     0x945b
+.debug_loc      0x00000000     0x7f3a
  *(.debug_loc)
- .debug_loc     0x00000000      0x8f0 TrafficControl/Adafruit_INA219.o
- .debug_loc     0x000008f0      0x5f0 TrafficControl/LocoPacket.o
- .debug_loc     0x00000ee0       0x26 TrafficControl/Timer.o
- .debug_loc     0x00000f06      0x56a TrafficControl/UART.o
- .debug_loc     0x00001470     0x382b LoconetLib/LocoNet.o
- .debug_loc     0x00004c9b      0x375 LoconetLib/utility/ln_buf.o
- .debug_loc     0x00005010      0x272 LoconetLib/utility/ln_sw_uart.o
- .debug_loc     0x00005282       0xd4 Sketch.o
- .debug_loc     0x00005356      0x87f TrafficControl/Wire/src/utility/twi.o
- .debug_loc     0x00005bd5      0xcbb TrafficControl/Wire/src/Wire.o
- .debug_loc     0x00006890      0x449 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
- .debug_loc     0x00006cd9      0x1b0 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
- .debug_loc     0x00006e89       0x72 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
- .debug_loc     0x00006efb     0x1c87 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
- .debug_loc     0x00008b82      0x28d D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
- .debug_loc     0x00008e0f      0x64c D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+ .debug_loc     0x00000000     0x1027 TrafficControl/Adafruit_BusIO_Register.o
+ .debug_loc     0x00001027      0x4f3 TrafficControl/Adafruit_GenericDevice.o
+ .debug_loc     0x0000151a      0xac7 TrafficControl/Adafruit_I2CDevice.o
+ .debug_loc     0x00001fe1      0x8f0 TrafficControl/Adafruit_INA219.o
+ .debug_loc     0x000028d1     0x147e TrafficControl/Adafruit_SPIDevice.o
+ .debug_loc     0x00003d4f      0x149 TrafficControl/Logic.o
+ .debug_loc     0x00003e98      0x1e4 TrafficControl/SPI.o
+ .debug_loc     0x0000407c      0x272 LoconetLib/utility/ln_sw_uart.o
+ .debug_loc     0x000042ee      0x11b Sketch.o
+ .debug_loc     0x00004409      0x395 TrafficControl/Wire/utility/twi.o
+ .debug_loc     0x0000479e      0xbd1 TrafficControl/Wire/Wire.o
+ .debug_loc     0x0000536f      0x449 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
+ .debug_loc     0x000057b8      0x1b0 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
+ .debug_loc     0x00005968       0x72 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
+ .debug_loc     0x000059da     0x1c87 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
+ .debug_loc     0x00007661      0x28d D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
+ .debug_loc     0x000078ee      0x64c D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
 
 .debug_macinfo
  *(.debug_macinfo)
@@ -2040,25 +2110,27 @@ END GROUP
 .debug_pubtypes
  *(.debug_pubtypes)
 
-.debug_ranges   0x00000000      0x8a0
+.debug_ranges   0x00000000      0x710
  *(.debug_ranges)
- .debug_ranges  0x00000000       0x90 TrafficControl/Adafruit_INA219.o
- .debug_ranges  0x00000090       0x78 TrafficControl/LocoPacket.o
- .debug_ranges  0x00000108       0x10 TrafficControl/Timer.o
- .debug_ranges  0x00000118       0x90 TrafficControl/UART.o
- .debug_ranges  0x000001a8      0x2a0 LoconetLib/LocoNet.o
- .debug_ranges  0x00000448       0x28 LoconetLib/utility/ln_buf.o
- .debug_ranges  0x00000470       0x30 LoconetLib/utility/ln_sw_uart.o
- .debug_ranges  0x000004a0       0x28 Sketch.o
- .debug_ranges  0x000004c8       0x88 TrafficControl/Wire/src/utility/twi.o
- .debug_ranges  0x00000550      0x100 TrafficControl/Wire/src/Wire.o
- .debug_ranges  0x00000650       0x58 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
- .debug_ranges  0x000006a8       0x38 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
- .debug_ranges  0x000006e0       0x20 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(main.o)
- .debug_ranges  0x00000700       0x20 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
- .debug_ranges  0x00000720      0x120 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
- .debug_ranges  0x00000840       0x38 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
- .debug_ranges  0x00000878       0x28 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+ .debug_ranges  0x00000000       0xc0 TrafficControl/Adafruit_BusIO_Register.o
+ .debug_ranges  0x000000c0       0x40 TrafficControl/Adafruit_GenericDevice.o
+ .debug_ranges  0x00000100       0x88 TrafficControl/Adafruit_I2CDevice.o
+ .debug_ranges  0x00000188       0x90 TrafficControl/Adafruit_INA219.o
+ .debug_ranges  0x00000218       0xb8 TrafficControl/Adafruit_SPIDevice.o
+ .debug_ranges  0x000002d0       0x10 TrafficControl/Logic.o
+ .debug_ranges  0x000002e0       0x28 TrafficControl/SPI.o
+ .debug_ranges  0x00000308       0x30 LoconetLib/utility/ln_sw_uart.o
+ .debug_ranges  0x00000338       0x28 Sketch.o
+ .debug_ranges  0x00000360       0x68 TrafficControl/Wire/utility/twi.o
+ .debug_ranges  0x000003c8       0xe8 TrafficControl/Wire/Wire.o
+ .debug_ranges  0x000004b0       0x58 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial.o)
+ .debug_ranges  0x00000508       0x38 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(HardwareSerial0.o)
+ .debug_ranges  0x00000540       0x20 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(main.o)
+ .debug_ranges  0x00000560       0x20 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(new.o)
+ .debug_ranges  0x00000580      0x120 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(Print.o)
+ .debug_ranges  0x000006a0       0x38 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring.o)
+ .debug_ranges  0x000006d8       0x28 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(wiring_digital.o)
+ .debug_ranges  0x00000700       0x10 D:\Test\CarSystCharger\TrafficControl\ArduinoCore\Debug\libArduinoCore.a(hooks.o)
 
 .debug_macro
  *(.debug_macro)

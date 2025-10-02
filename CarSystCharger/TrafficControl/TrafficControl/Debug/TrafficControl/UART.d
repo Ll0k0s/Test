@@ -35,7 +35,13 @@ TrafficControl/UART.d TrafficControl/UART.o: ../TrafficControl/UART.cpp \
  c:\program\ files\ (x86)\atmel\studio\7.0\toolchain\avr8\avr8-gnu-toolchain\avr\include\util\delay_basic.h \
  ..\\..\ArduinoCore\include\core/Arduino.h \
  ..\\..\ArduinoCore\include\variants\standard/pins_arduino.h \
- ../TrafficControl/Logic.h ../TrafficControl/LocoPacket.h \
+ ../TrafficControl/Logic.h ../TrafficControl/Adafruit_ina219.h \
+ ../TrafficControl/Adafruit_BusIO_Register.h \
+ ../TrafficControl/Adafruit_GenericDevice.h \
+ ../TrafficControl/Adafruit_I2CDevice.h ../TrafficControl/Wire/Wire.h \
+ ..\\..\ArduinoCore\include\core/Stream.h \
+ ../TrafficControl/Adafruit_SPIDevice.h \
+ ..\\..\ArduinoCore\include\core/SPI.h ../TrafficControl/LocoPacket.h \
  ../LoconetLib/LocoNet.h ../LoconetLib/utility/ln_buf.h \
  ../LoconetLib/utility/ln_config.h ../LoconetLib/utility/ln_opc.h \
  ../LoconetLib/utility/ln_opc.h ../LoconetLib/utility/utils.h
@@ -115,6 +121,22 @@ c:\program\ files\ (x86)\atmel\studio\7.0\toolchain\avr8\avr8-gnu-toolchain\avr\
 ..\\..\ArduinoCore\include\variants\standard/pins_arduino.h:
 
 ../TrafficControl/Logic.h:
+
+../TrafficControl/Adafruit_ina219.h:
+
+../TrafficControl/Adafruit_BusIO_Register.h:
+
+../TrafficControl/Adafruit_GenericDevice.h:
+
+../TrafficControl/Adafruit_I2CDevice.h:
+
+../TrafficControl/Wire/Wire.h:
+
+..\\..\ArduinoCore\include\core/Stream.h:
+
+../TrafficControl/Adafruit_SPIDevice.h:
+
+..\\..\ArduinoCore\include\core/SPI.h:
 
 ../TrafficControl/LocoPacket.h:
 

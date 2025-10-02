@@ -15,8 +15,6 @@
   You should have received a copy of the GNU Lesser General Public
   License along with this library; if not, write to the Free Software
   Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA
-
-  Modified 2020 by Greyson Christoforo (grey@christoforo.net) to implement timeouts
 */
 
 #ifndef twi_h
@@ -24,7 +22,16 @@
 
   #include <inttypes.h>
 
-  //#define ATMEGA8
+  #ifndef TWBR
+  #define TWBR         TWBR0         //_SFR_MEM8(0xB8)
+  #define TWSR         TWSR0         //_SFR_MEM8(0xB9)
+  #define TWAR         TWAR0         //_SFR_MEM8(0xBA)
+  #define TWDR         TWDR0         //_SFR_MEM8(0xBB)
+  #define TWCR         TWCR0         //_SFR_MEM8(0xBC)
+  #define TWAMR        TWAMR0        //_SFR_MEM8(0xBD)
+  #define TWI_vect_num TWI0_vect_num //24
+  #define TWI_vect     TWI0_vect     //_VECTOR(24)
+  #endif
 
   #ifndef TWI_FREQ
   #define TWI_FREQ 100000L
@@ -43,7 +50,6 @@
   void twi_init(void);
   void twi_disable(void);
   void twi_setAddress(uint8_t);
-  void twi_setFrequency(uint32_t);
   uint8_t twi_readFrom(uint8_t, uint8_t*, uint8_t, uint8_t);
   uint8_t twi_writeTo(uint8_t, uint8_t*, uint8_t, uint8_t, uint8_t);
   uint8_t twi_transmit(const uint8_t*, uint8_t);
@@ -52,8 +58,5 @@
   void twi_reply(uint8_t);
   void twi_stop(void);
   void twi_releaseBus(void);
-  void twi_setTimeoutInMicros(uint32_t, bool);
-  void twi_handleTimeout(bool);
-  bool twi_manageTimeoutFlag(bool);
 
 #endif

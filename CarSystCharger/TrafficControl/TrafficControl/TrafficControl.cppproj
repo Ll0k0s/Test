@@ -42,7 +42,8 @@
         </dependencies>
       </framework-data>
     </AsfFrameworkConfig>
-    <avrtool>com.atmel.avrdbg.tool.atmelice</avrtool>
+    <avrtool>
+    </avrtool>
     <avrtoolserialnumber>J42700024857</avrtoolserialnumber>
     <avrdeviceexpectedsignature>0x1E9516</avrdeviceexpectedsignature>
     <com_atmel_avrdbg_tool_atmelice>
@@ -99,6 +100,7 @@
     <ToolchainSettings>
       <AvrGccCpp>
         <avrgcc.common.Device>-mmcu=atmega328pb -B "%24(PackRepoDir)\atmel\ATmega_DFP\1.7.374\gcc\dev\atmega328pb"</avrgcc.common.Device>
+        <avrgcc.common.optimization.RelaxBranches>True</avrgcc.common.optimization.RelaxBranches>
         <avrgcc.common.outputfiles.hex>True</avrgcc.common.outputfiles.hex>
         <avrgcc.common.outputfiles.lss>True</avrgcc.common.outputfiles.lss>
         <avrgcc.common.outputfiles.eep>True</avrgcc.common.outputfiles.eep>
@@ -179,6 +181,7 @@
     <ToolchainSettings>
       <AvrGccCpp>
         <avrgcc.common.Device>-mmcu=atmega328pb -B "%24(PackRepoDir)\atmel\ATmega_DFP\1.7.374\gcc\dev\atmega328pb"</avrgcc.common.Device>
+        <avrgcc.common.optimization.RelaxBranches>True</avrgcc.common.optimization.RelaxBranches>
         <avrgcc.common.outputfiles.hex>True</avrgcc.common.outputfiles.hex>
         <avrgcc.common.outputfiles.lss>True</avrgcc.common.outputfiles.lss>
         <avrgcc.common.outputfiles.eep>True</avrgcc.common.outputfiles.eep>
@@ -297,6 +300,9 @@
     <Compile Include="TrafficControl\Adafruit_SPIDevice.h">
       <SubType>compile</SubType>
     </Compile>
+    <Compile Include="TrafficControl\Charger.cpp">
+      <SubType>compile</SubType>
+    </Compile>
     <Compile Include="TrafficControl\LocoPacket.cpp">
       <SubType>compile</SubType>
     </Compile>
@@ -363,16 +369,16 @@
     <Compile Include="Sketch.cpp">
       <SubType>compile</SubType>
     </Compile>
-    <Compile Include="TrafficControl\Wire\src\utility\twi.c">
+    <Compile Include="TrafficControl\Wire\utility\twi.c">
       <SubType>compile</SubType>
     </Compile>
-    <Compile Include="TrafficControl\Wire\src\utility\twi.h">
+    <Compile Include="TrafficControl\Wire\utility\twi.h">
       <SubType>compile</SubType>
     </Compile>
-    <Compile Include="TrafficControl\Wire\src\Wire.cpp">
+    <Compile Include="TrafficControl\Wire\Wire.cpp">
       <SubType>compile</SubType>
     </Compile>
-    <Compile Include="TrafficControl\Wire\src\Wire.h">
+    <Compile Include="TrafficControl\Wire\Wire.h">
       <SubType>compile</SubType>
     </Compile>
     <Content Include="readme.html">
@@ -390,45 +396,7 @@
     <Folder Include="LoconetLib\utility" />
     <Folder Include="TrafficControl" />
     <Folder Include="TrafficControl\Wire\" />
-    <Folder Include="TrafficControl\Wire\examples\" />
-    <Folder Include="TrafficControl\Wire\examples\digital_potentiometer\" />
-    <Folder Include="TrafficControl\Wire\examples\i2c_scanner\" />
-    <Folder Include="TrafficControl\Wire\examples\master_reader\" />
-    <Folder Include="TrafficControl\Wire\examples\master_writer\" />
-    <Folder Include="TrafficControl\Wire\examples\SFRRanger_reader\" />
-    <Folder Include="TrafficControl\Wire\examples\slave_receiver\" />
-    <Folder Include="TrafficControl\Wire\examples\slave_sender\" />
-    <Folder Include="TrafficControl\Wire\src\" />
-    <Folder Include="TrafficControl\Wire\src\utility\" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="TrafficControl\Wire\examples\digital_potentiometer\digital_potentiometer.ino">
-      <SubType>compile</SubType>
-    </None>
-    <None Include="TrafficControl\Wire\examples\i2c_scanner\i2c_scanner.ino">
-      <SubType>compile</SubType>
-    </None>
-    <None Include="TrafficControl\Wire\examples\master_reader\master_reader.ino">
-      <SubType>compile</SubType>
-    </None>
-    <None Include="TrafficControl\Wire\examples\master_writer\master_writer.ino">
-      <SubType>compile</SubType>
-    </None>
-    <None Include="TrafficControl\Wire\examples\SFRRanger_reader\SFRRanger_reader.ino">
-      <SubType>compile</SubType>
-    </None>
-    <None Include="TrafficControl\Wire\examples\slave_receiver\slave_receiver.ino">
-      <SubType>compile</SubType>
-    </None>
-    <None Include="TrafficControl\Wire\examples\slave_sender\slave_sender.ino">
-      <SubType>compile</SubType>
-    </None>
-    <None Include="TrafficControl\Wire\keywords.txt">
-      <SubType>compile</SubType>
-    </None>
-    <None Include="TrafficControl\Wire\library.properties">
-      <SubType>compile</SubType>
-    </None>
+    <Folder Include="TrafficControl\Wire\utility\" />
   </ItemGroup>
   <Import Project="$(AVRSTUDIO_EXE_PATH)\\Vs\\Compiler.targets" />
 </Project>

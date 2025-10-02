@@ -26,7 +26,7 @@
 
 #include "Arduino.h"
 
-#include "Wire/src/Wire.h"
+#include "Wire/Wire.h"
 
 #include "Adafruit_INA219.h"
 

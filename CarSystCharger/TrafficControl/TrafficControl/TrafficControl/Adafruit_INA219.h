@@ -20,7 +20,7 @@
 #include "Arduino.h"
 #include "Adafruit_BusIO_Register.h"
 #include "Adafruit_I2CDevice.h"
-#include "Wire.h"
+#include "Wire/Wire.h"
 
 /** calculated I2C address: 0 = GND, 1 = V+ **/
 /* The address is controlled by the A0 and A1 inputs on the INA219:

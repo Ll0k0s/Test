@@ -40,7 +40,13 @@ TrafficControl/LocoPacket.d TrafficControl/LocoPacket.o: \
  ../LoconetLib/utility/ln_buf.h ../LoconetLib/utility/ln_config.h \
  ../LoconetLib/utility/ln_opc.h ../LoconetLib/utility/ln_opc.h \
  ../LoconetLib/utility/utils.h ../TrafficControl/Logic.h \
- ../TrafficControl/UART.h
+ ../TrafficControl/Adafruit_ina219.h \
+ ../TrafficControl/Adafruit_BusIO_Register.h \
+ ../TrafficControl/Adafruit_GenericDevice.h \
+ ../TrafficControl/Adafruit_I2CDevice.h ../TrafficControl/Wire/Wire.h \
+ ..\\..\ArduinoCore\include\core/Stream.h \
+ ../TrafficControl/Adafruit_SPIDevice.h \
+ ..\\..\ArduinoCore\include\core/SPI.h ../TrafficControl/UART.h
 
 ../TrafficControl/Settings.h:
 
@@ -131,5 +137,21 @@ c:\program\ files\ (x86)\atmel\studio\7.0\toolchain\avr8\avr8-gnu-toolchain\avr\
 ../LoconetLib/utility/utils.h:
 
 ../TrafficControl/Logic.h:
+
+../TrafficControl/Adafruit_ina219.h:
+
+../TrafficControl/Adafruit_BusIO_Register.h:
+
+../TrafficControl/Adafruit_GenericDevice.h:
+
+../TrafficControl/Adafruit_I2CDevice.h:
+
+../TrafficControl/Wire/Wire.h:
+
+..\\..\ArduinoCore\include\core/Stream.h:
+
+../TrafficControl/Adafruit_SPIDevice.h:
+
+..\\..\ArduinoCore\include\core/SPI.h:
 
 ../TrafficControl/UART.h:

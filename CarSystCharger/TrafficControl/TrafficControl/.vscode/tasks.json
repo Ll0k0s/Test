@@ -1,0 +1,74 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build TrafficControl",
+            "type": "shell",
+            "command": "make",
+            "args": ["all"],
+            "options": {
+                "cwd": "${workspaceFolder}/Debug",
+                "env": {
+                    "PATH": "C:\\Program Files (x86)\\Atmel\\Studio\\7.0\\toolchain\\avr8\\avr8-gnu-toolchain\\bin;C:\\Program Files (x86)\\Atmel\\Studio\\7.0\\shellutils;${env:PATH}"
+                }
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": [
+                {
+                    "owner": "cpp",
+                    "source": "gcc",
+                    "fileLocation": ["relative", "${workspaceFolder}/Debug"],
+                    "pattern": {
+                        "regexp": "^(.+?):(\\d+):(\\d+):\\s+(warning|error|note):\\s+(.*)$",
+                        "file": 1,
+                        "line": 2,
+                        "column": 3,
+                        "severity": 4,
+                        "message": 5
+                    }
+                }
+            ]
+        },
+        {
+            "label": "Clean TrafficControl",
+            "type": "shell",
+            "command": "make",
+            "args": ["clean"],
+            "options": {
+                "cwd": "${workspaceFolder}/Debug",
+                "env": {
+                    "PATH": "C:\\Program Files (x86)\\Atmel\\Studio\\7.0\\toolchain\\avr8\\avr8-gnu-toolchain\\bin;C:\\Program Files (x86)\\Atmel\\Studio\\7.0\\shellutils;${env:PATH}"
+                }
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            }
+        },
+        {
+            "label": "Upload to Device",
+            "type": "process",
+            "command": "C:\\Program Files (x86)\\Atmel\\Studio\\7.0\\atbackend\\atprogram.exe",
+            "args": [
+                "-t", "atmelice",
+                "-i", "ISP",
+                "-d", "atmega328pb",
+                "chiperase",
+                "program",
+                "-f", "${workspaceFolder}/Debug/TrafficControl.hex"
+            ],
+            "dependsOn": ["Build TrafficControl"],
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            }
+        }
+    ]
+}

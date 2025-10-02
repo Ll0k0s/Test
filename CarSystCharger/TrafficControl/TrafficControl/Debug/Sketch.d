@@ -34,19 +34,14 @@ Sketch.d Sketch.o: .././Sketch.cpp \
  c:\program\ files\ (x86)\atmel\studio\7.0\toolchain\avr8\avr8-gnu-toolchain\avr\include\util\delay_basic.h \
  ..\\..\ArduinoCore\include\core/Arduino.h \
  ..\\..\ArduinoCore\include\variants\standard/pins_arduino.h \
- ../LoconetLib/LocoNet.h ../LoconetLib/utility/ln_buf.h \
- ../LoconetLib/utility/ln_config.h ../LoconetLib/utility/ln_opc.h \
- ../LoconetLib/utility/ln_opc.h ../LoconetLib/utility/utils.h \
- .././TrafficControl\Settings.h .././TrafficControl\UART.h \
- .././TrafficControl\Shift_reg.h .././TrafficControl\Timer.h \
- .././TrafficControl\Logic.h .././TrafficControl\LocoPacket.h \
- .././TrafficControl/Adafruit_INA219.h \
+ .././TrafficControl/Wire/Wire.h ..\\..\ArduinoCore\include\core/Stream.h \
+ .././TrafficControl/Adafruit_ina219.h \
  .././TrafficControl/Adafruit_BusIO_Register.h \
  .././TrafficControl/Adafruit_GenericDevice.h \
- .././TrafficControl/Adafruit_I2CDevice.h .././TrafficControl/Wire.h \
- ..\\..\ArduinoCore\include\core/Stream.h \
+ .././TrafficControl/Adafruit_I2CDevice.h .././TrafficControl/Wire/Wire.h \
  .././TrafficControl/Adafruit_SPIDevice.h \
- ..\\..\ArduinoCore\include\core/SPI.h
+ ..\\..\ArduinoCore\include\core/SPI.h .././TrafficControl/Logic.h \
+ .././TrafficControl/Adafruit_ina219.h
 
 ..\\..\ArduinoCore\include\core/Arduino.h:
 
@@ -118,31 +113,11 @@ c:\program\ files\ (x86)\atmel\studio\7.0\toolchain\avr8\avr8-gnu-toolchain\avr\
 
 ..\\..\ArduinoCore\include\variants\standard/pins_arduino.h:
 
-../LoconetLib/LocoNet.h:
+.././TrafficControl/Wire/Wire.h:
 
-../LoconetLib/utility/ln_buf.h:
+..\\..\ArduinoCore\include\core/Stream.h:
 
-../LoconetLib/utility/ln_config.h:
-
-../LoconetLib/utility/ln_opc.h:
-
-../LoconetLib/utility/ln_opc.h:
-
-../LoconetLib/utility/utils.h:
-
-.././TrafficControl\Settings.h:
-
-.././TrafficControl\UART.h:
-
-.././TrafficControl\Shift_reg.h:
-
-.././TrafficControl\Timer.h:
-
-.././TrafficControl\Logic.h:
-
-.././TrafficControl\LocoPacket.h:
-
-.././TrafficControl/Adafruit_INA219.h:
+.././TrafficControl/Adafruit_ina219.h:
 
 .././TrafficControl/Adafruit_BusIO_Register.h:
 
@@ -150,10 +125,12 @@ c:\program\ files\ (x86)\atmel\studio\7.0\toolchain\avr8\avr8-gnu-toolchain\avr\
 
 .././TrafficControl/Adafruit_I2CDevice.h:
 
-.././TrafficControl/Wire.h:
-
-..\\..\ArduinoCore\include\core/Stream.h:
+.././TrafficControl/Wire/Wire.h:
 
 .././TrafficControl/Adafruit_SPIDevice.h:
 
 ..\\..\ArduinoCore\include\core/SPI.h:
+
+.././TrafficControl/Logic.h:
+
+.././TrafficControl/Adafruit_ina219.h:
