@@ -82,7 +82,10 @@ void TwoWire::end(void)
 
 void TwoWire::setClock(uint32_t frequency)
 {
-  TWBR = ((F_CPU / frequency) - 16) / 2;
+  // Directly setting the TWBR register restricts this library to AVR based
+  // architectures.  Use the common twi_setFrequency helper instead so the
+  // code can compile on a wider range of targets.
+  twi_setFrequency(frequency);
 }
 
 uint8_t TwoWire::requestFrom(uint8_t address, uint8_t quantity, uint32_t iaddress, uint8_t isize, uint8_t sendStop)
